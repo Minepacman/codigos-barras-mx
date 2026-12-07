@@ -1,39 +1,39 @@
 {
   "version": 1,
-  "fecha": "2026-11-30",
-  "productos": 24849,
+  "fecha": "2026-12-07",
+  "productos": 24979,
   "por_fuente": {
-    "obf": 601,
-    "off": 23929,
-    "opf": 242,
+    "obf": 607,
+    "off": 24051,
+    "opf": 244,
     "opff": 77
   },
   "por_categoria": {
-    "Abarrotes": 6224,
-    "Bebidas": 2094,
-    "Bebés": 180,
-    "Botanas": 1398,
-    "Carnes y embutidos": 1458,
-    "Congelados": 407,
-    "Dulces": 1146,
-    "Enlatados": 414,
-    "Higiene personal": 1074,
+    "Abarrotes": 6340,
+    "Bebidas": 2098,
+    "Bebés": 181,
+    "Botanas": 1409,
+    "Carnes y embutidos": 1483,
+    "Congelados": 414,
+    "Dulces": 1149,
+    "Enlatados": 397,
+    "Higiene personal": 1077,
     "Limpieza": 105,
-    "Lácteos": 2717,
-    "Mascotas": 110,
-    "Otros": 5959,
-    "Panadería": 1563
+    "Lácteos": 2718,
+    "Mascotas": 111,
+    "Otros": 5923,
+    "Panadería": 1574
   },
   "fragmentos": 1000,
   "esquema_fragmentos": "api/v1/<ultimos 3 digitos del codigo normalizado>.json",
   "archivos": {
     "catalogo-mx.csv": {
-      "sha256": "477c1c8c180234ab2f45f8e8b07cf891abc6cdb34adbedc64ee232693390848a",
-      "bytes": 3486609
+      "sha256": "a27fbe52cbd1bc34a8128c15384f5177e3681dd77776d9a712d1bf5328f7c4cd",
+      "bytes": 3506850
     },
     "catalogo-mx.jsonl": {
-      "sha256": "3d31a68bca6a9d4ab3888238d11cb995febacec85f6fe3c92438828c32bd496f",
-      "bytes": 7047996
+      "sha256": "bfbb70ddcceb89a9ce5b0734702d1febe0ac80e54f70a6534de25ea1b6ca19a2",
+      "bytes": 7086985
     }
   },
   "atribucion": "Contiene información de Open Food Facts, disponible bajo la Open Database License (ODbL)"
