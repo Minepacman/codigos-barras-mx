@@ -152,6 +152,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0016000261648,fiber one chewy bars,Fiber One,160,g,160 g,Abarrotes,https://images.openfoodfacts.org/images/products/001/600/026/1648/front_es.34.200.jpg,off,2026-03-25
 0016000261655,General mills calorie chocolate peanut butter chewy bars,Fiber One,116,g,116 g,Dulces,https://images.openfoodfacts.org/images/products/001/600/026/1655/front_es.17.200.jpg,off,2026-04-02
 0016000272019,Lucky Charms,Nestle,326,g,326 g,Abarrotes,https://images.openfoodfacts.org/images/products/001/600/027/2019/front_es.8.200.jpg,off,2026-04-02
+0016000275263,Cheerios,General Mills,8.9,oz,8.9 oz,Abarrotes,https://images.openfoodfacts.org/images/products/001/600/027/5263/front_en.77.200.jpg,off,2026-12-23
 0016000289970,Betún sabor chocolate,Betty crocker,453,g,453 g,Abarrotes,https://images.openfoodfacts.org/images/products/001/600/028/9970/front_es.26.200.jpg,off,2026-04-02
 0016000289987,Rich & creamy vanilla frosting,Betty crocker,453,g,453 gr,Abarrotes,https://images.openfoodfacts.org/images/products/001/600/028/9987/front_es.10.200.jpg,off,2026-04-02
 0016000289994,Harina para preparar galletas con chispas de chocolate,Betty Crocker,496,g,496 gr,Abarrotes,https://images.openfoodfacts.org/images/products/001/600/028/9994/front_es.11.200.jpg,off,2026-08-23
@@ -278,6 +279,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0024456012103,Elotitos tiernos San Miguel,San Miguel,130,g,130 g,Enlatados,https://images.openfoodfacts.org/images/products/002/445/601/2103/front_es.8.200.jpg,off,2026-04-02
 0024456012110,Elotitos tiernos San Miguel,San Miguel,425,g,425 g,Enlatados,https://images.openfoodfacts.org/images/products/002/445/601/2110/front_es.8.200.jpg,off,2026-04-02
 0024456031937,Cous Cous original San Miguel,San Miguel,250,g,250 g,Abarrotes,https://images.openfoodfacts.org/images/products/002/445/603/1937/front_es.8.200.jpg,off,2026-04-02
+0024456036369,Tiras de pimiento morrón,San Miguel de origen,110,g,110gr,Enlatados,https://images.openfoodfacts.org/images/products/002/445/603/6369/front_es.3.200.jpg,off,2026-12-26
 0024456038417,Salsa organica verde,San Miguel,450,g,450 g,Abarrotes,https://images.openfoodfacts.org/images/products/002/445/603/8417/front_es.15.200.jpg,off,2026-04-02
 0024456038714,san-miguel,San Miguel,,,,Otros,https://images.openfoodfacts.org/images/products/002/445/603/8714/front_es.3.200.jpg,off,2025-06-26
 0024456038905,Pepinillos Rebanados Curtidos,San Miguel,780,g,780 g,Enlatados,https://images.openfoodfacts.org/images/products/002/445/603/8905/front_es.19.200.jpg,off,2026-09-29
@@ -298,6 +300,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0025000044083,Simply lemonade,,,,,Otros,https://images.openfoodfacts.org/images/products/002/500/004/4083/front_es.3.200.jpg,off,2026-11-19
 0025046150137,Bocadin,,10.5,g,"10,5 g",Dulces,https://images.openfoodfacts.org/images/products/002/504/615/0137/front_es.33.200.jpg,off,2026-03-27
 0025046501052,Bocadín Sabor a chocolate,Bocadin,50,pz,50 piezas,Panadería,https://images.openfoodfacts.org/images/products/002/504/650/1052/front_es.12.200.jpg,off,2026-07-07
+0025293001503,Almond Milk,Silk,1.89,l,1.89 L,Lácteos,https://images.openfoodfacts.org/images/products/002/529/300/1503/front_en.168.200.jpg,off,2026-12-21
 0025293002678,Silk almendra vainilla,Silk,946,ml,946ml,Lácteos,https://images.openfoodfacts.org/images/products/002/529/300/2678/front_es.27.200.jpg,off,2026-04-02
 0025293002906,Leche de Almendras sin Azúcar,Silk,1,l,1 L c/u,Lácteos,,off,2026-04-02
 0025293003668,Silla Almendra Vainilla,Silk,190,,190,Lácteos,https://images.openfoodfacts.org/images/products/002/529/300/3668/front_es.3.200.jpg,off,2026-04-02
@@ -305,6 +308,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0025500065588,Folgers tostado clásico café,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/002/550/006/5588/front_en.3.200.jpg,off,2026-10-28
 0025500951904,Café Tostado Clásico,Folgers,816,g,816 g,Bebidas,https://images.openfoodfacts.org/images/products/002/550/095/1904/front_es.11.200.jpg,off,2026-04-02
 0025675301214,Sour belts,,,,,Otros,https://images.openfoodfacts.org/images/products/002/567/530/1214/front_fr.3.200.jpg,off,2026-04-02
+0026169039019,Vanilla Fragrance Body Spray,Body Fantasies,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/002/616/903/9019/front_es.3.200.jpg,obf,2026-12-25
 0026200014623,Slim Jim,Slim Jim,32,g,32 g,Botanas,https://images.openfoodfacts.org/images/products/002/620/001/4623/front_en.3.200.jpg,off,2026-04-02
 0027000487709,Mantequilla Mutable Reducida En Grasa,Orville redenbacher's,,,,Lácteos,,off,2026-04-02
 0027000500330,Salsa de tomate para pasta tradicional,Hunt's,680,g,680 g,Abarrotes,https://images.openfoodfacts.org/images/products/002/700/050/0330/front_es.4.200.jpg,off,2026-04-02
@@ -321,7 +325,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0028400009874,Dinamita Sabor Chile Y Limón,Doritos,,,,Abarrotes,,off,2026-04-02
 0028400033015,Crunchy Oat Granola Cookies Apple & Cinnamon,Quaker,,,,Panadería,,off,2026-04-02
 0029300000206,Cream cheese frosting,,,,,Lácteos,https://images.openfoodfacts.org/images/products/02932036/front_fr.3.200.jpg,off,2026-04-02
-0029700001414,Mashed potatoes buttery homestyle,Idahoan,1.36,kg,1.36 kg,Abarrotes,https://images.openfoodfacts.org/images/products/002/970/000/1414/front_es.20.200.jpg,off,2026-09-14
+0029700001414,Mashed potatoes buttery homestyle,Idahoan,1.36,kg,1.36 kg,Abarrotes,https://images.openfoodfacts.org/images/products/002/970/000/1414/front_es.20.200.jpg,off,2026-12-26
 0029714845615,Salmón Sockeye Salvaje De Alaska,Orca Bay Foods,,,,Otros,,off,2026-04-02
 0030034947606,Red Cherry Tov,,454,g,454 Grs,Otros,https://images.openfoodfacts.org/images/products/003/003/494/7606/front_es.11.200.jpg,off,2025-10-14
 0030034949198,Yoom,Nature Fresh Farms,340,g,12 Oz 340 g,Otros,https://images.openfoodfacts.org/images/products/003/003/494/9198/front_es.3.200.jpg,off,2023-08-29
@@ -365,7 +369,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0032239058149,Del Valle Nectar de Durazno,del valle,200,ml,200 ml,Bebidas,https://images.openfoodfacts.org/images/products/003/223/905/8149/front_es.15.200.jpg,off,2026-04-02
 0032239058156,Néctar Clarificado De Manzana,Del Valle,200,ml,200 ml,Bebidas,https://images.openfoodfacts.org/images/products/003/223/905/8156/front_es.14.200.jpg,off,2026-04-02
 0032601953867,Ensalada Primavera,Earthbound Farm,,,,Otros,https://images.openfoodfacts.org/images/products/003/260/195/3867/front_ca.3.200.jpg,off,2026-10-01
-0032601953904,Espinaca Baby,Earthbound Farm,,,,Bebés,,off,2026-10-30
+0032601953904,Espinaca Baby,Earthbound Farm,,,,Bebés,https://images.openfoodfacts.org/images/products/003/260/195/3904/front_en.4.200.jpg,off,2026-12-23
 0032601953935,Ensalada Primavera,Orgánic,,,,Otros,,off,2026-08-24
 0033200186601,advance white,arm,,,,Otros,,off,2025-07-16
 0033357043307,Toasted Sesame Dressing,Kewpie,,,,Otros,https://images.openfoodfacts.org/images/products/003/335/704/3307/front_en.3.200.jpg,off,2026-05-15
@@ -486,7 +490,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0039978409195,polenta,Bob's Red Mill,,,,Abarrotes,,off,2026-04-02
 0039978414649,Mezcla para brownie Red Mill,Red Mill,595,g,595 g,Abarrotes,https://images.openfoodfacts.org/images/products/003/997/841/4649/front_es.7.200.jpg,off,2026-04-02
 0039978425461,Levadura Nutricional,Bob’s Red Mill,,,,Abarrotes,https://images.openfoodfacts.org/images/products/003/997/842/5461/front_es.3.200.jpg,off,2026-04-02
-0039978803665,Muesli sin gluten,Bob's Red Mill,,,,Otros,https://images.openfoodfacts.org/images/products/003/997/880/3665/front_fr.3.200.jpg,off,2026-04-02
+0039978803665,Muesli sin gluten,Bob's Red Mill,,,,Otros,https://images.openfoodfacts.org/images/products/003/997/880/3665/front_fr.3.200.jpg,off,2026-12-23
 0039978803757,Hojuelas de avena sin gluten,Bob's Red Mill,907,g,907 g,Abarrotes,https://images.openfoodfacts.org/images/products/003/997/880/3757/front_es.21.200.jpg,off,2026-04-02
 0039978804525,Harina multiuso sin gluten Red Mill,Red Mill,623,g,623 g,Abarrotes,https://images.openfoodfacts.org/images/products/003/997/880/4525/front_es.7.200.jpg,off,2026-04-02
 0039978804624,Bob's Red Mill Mezcla para hotcakes,Bob's Red Mill,623,,623,Panadería,https://images.openfoodfacts.org/images/products/003/997/880/4624/front_es.4.200.jpg,off,2026-04-02
@@ -509,7 +513,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0041220049998,Tostadas De Maíz,Hill Country Fare,,,,Panadería,,off,2026-04-02
 0041220050055,Maiz Palomero Hill Country Fare,Hill Country Fare,500,g,500 g,Abarrotes,https://images.openfoodfacts.org/images/products/004/122/005/0055/front_es.9.200.jpg,off,2026-04-02
 0041220050734,Shredded/rayado Gouda,Heb,,,,Otros,,off,2026-04-02
-0041220062836,Jarabe sabor a mantequilla,Hill Country Fare,710,ml,710 ml,Higiene personal,https://images.openfoodfacts.org/images/products/004/122/006/2836/front_es.3.200.jpg,off,2026-04-02
+0041220062836,Jarabe sabor a mantequilla,Hill Country Fare,710,ml,710 ml,Abarrotes,https://images.openfoodfacts.org/images/products/004/122/006/2836/front_es.3.200.jpg,off,2026-12-24
 0041220064236,Sharp Cheddar,HEB,,,,Otros,,off,2026-04-02
 0041220067589,Queso Tipo Cheddar Rallado,H-E-B,,,,Lácteos,,off,2026-08-23
 0041220075997,Sazonador Pimienta Limon,Hill Country Fare,,,,Abarrotes,,off,2026-04-02
@@ -692,7 +696,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0041420048555,sour brite crawlers,Trolli,,,,Otros,https://images.openfoodfacts.org/images/products/004/142/004/8555/front_fr.3.200.jpg,off,2026-04-02
 0041449000954,Harina completa preparada para hot cakes echos con chispas de chocolate,Krusteaz,680,g,680 gr,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/900/0954/front_es.5.200.jpg,off,2026-04-02
 0041449001104,Complete pancake mix buttermilk,Krusteaz,907,g,907 gr,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/900/1104/front_es.19.200.jpg,off,2026-06-04
-0041449003153,Harina preparada completamente para hacer Hot Cakes,Krusteaz,4.53,kg,4.53 kg,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/900/3153/front_es.87.200.jpg,off,2026-11-30
+0041449003153,Harina preparada completamente para hacer Hot Cakes,Krusteaz,4.53,kg,4.53 kg,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/900/3153/front_es.87.200.jpg,off,2026-12-25
 0041449111407,Harina preparada para pastel vateado con canela,Krusteaz,595,g,595 gr,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/911/1407/front_es.11.200.jpg,off,2026-08-23
 0041449300139,Harina preparada para pastelistos sabor mora azul,Krusteaz,384,g,384 gr,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/930/0139/front_es.9.200.jpg,off,2026-07-27
 0041449302546,Harina preparada para pastelillos estilo brownies,Ghirardelli,531,g,531 gr,Abarrotes,https://images.openfoodfacts.org/images/products/004/144/930/2546/front_es.10.200.jpg,off,2026-11-23
@@ -883,6 +887,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0052100737256,green tea,McCORMICK,35,g,35 g,Bebidas,https://images.openfoodfacts.org/images/products/005/210/073/7256/front_es.11.200.jpg,off,2026-04-02
 0052287200819,Seasoned bread crumbs,,,,,Panadería,https://images.openfoodfacts.org/images/products/005/228/720/0819/front_fr.3.200.jpg,off,2026-04-02
 0052287200888,Fish Fry,,8,oz,8 oz,Otros,https://images.openfoodfacts.org/images/products/005/228/720/0888/front_fr.3.200.jpg,off,2026-04-02
+0052291091366,Whole bell peppers roasted in strips,Corina,110,g,110gr,Enlatados,https://images.openfoodfacts.org/images/products/005/229/109/1366/front_es.3.200.jpg,off,2026-12-27
 0052548555917,Barbecue Chips,7/11,,,,Botanas,,off,2026-04-02
 0052548558406,Purified water,,,,,Bebidas,https://images.openfoodfacts.org/images/products/005/254/855/8406/front_es.8.200.jpg,off,2026-12-06
 0052548558413,Agua Purificada,7 Select,1,l,1 l,Bebidas,https://images.openfoodfacts.org/images/products/005/254/855/8413/front_es.4.200.jpg,off,2026-04-02
@@ -939,7 +944,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0058200004793,Plenia salchicha de pavo,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/05847923/front_es.3.200.jpg,off,2026-12-07
 0058716978878,Pumpkin Pie Almonds,Planters,,,,Otros,,off,2026-11-21
 0058897091229,Champiñones rebanafos 186g,,,,,Otros,https://images.openfoodfacts.org/images/products/005/889/709/1229/front_en.3.200.jpg,off,2025-06-04
-0058897091366,Pimiento morron corina 225g,,,,,Otros,https://images.openfoodfacts.org/images/products/005/889/709/1366/front_en.3.200.jpg,off,2025-05-14
+0058897091366,Pimiento morron corina 225g,Corina,,,,Otros,https://images.openfoodfacts.org/images/products/005/889/709/1366/front_en.3.200.jpg,off,2026-12-27
 0058897092622,Crema de Avellanas con Cacao,Corina,350,g,350g,Abarrotes,https://images.openfoodfacts.org/images/products/005/889/709/2622/front_es.13.200.jpg,off,2026-04-02
 0058897093728,Sirop chocolat,,,,,Otros,https://images.openfoodfacts.org/images/products/005/889/709/3728/front_fr.3.200.jpg,off,2026-04-02
 0058897093841,Sardinas corina,,,,,Enlatados,https://images.openfoodfacts.org/images/products/005/889/709/3841/front_en.3.200.jpg,off,2025-05-14
@@ -1044,7 +1049,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0073100003400,Thermotek,no se,,,,Otros,,off,2026-01-03
 0073141110815,Poky,Pocky,41,g,1.45 oz (41 g),Panadería,https://images.openfoodfacts.org/images/products/007/314/111/0815/front_es.8.200.jpg,off,2026-03-18
 0073141150040,Pocky chocolate Glico,Glico,40,g,40 g,Panadería,https://images.openfoodfacts.org/images/products/007/314/115/0040/front_es.8.200.jpg,off,2026-05-05
-0073141150057,Pocky Strawberry cream covered Biscuits Sticks,Pocky,40,g,40 g,Panadería,https://images.openfoodfacts.org/images/products/007/314/115/0057/front_es.9.200.jpg,off,2026-09-15
+0073141150057,Pocky Strawberry cream covered Biscuits Sticks,Pocky,40,g,40 g,Panadería,https://images.openfoodfacts.org/images/products/007/314/115/0057/front_es.9.200.jpg,off,2026-12-21
 0073141152945,Pocky matcha Glico,Glico,40,g,40 g,Panadería,https://images.openfoodfacts.org/images/products/007/314/115/2945/front_es.8.200.jpg,off,2026-04-02
 0073321037277,Icee congeladas,Icee,532.26,ml,"532,26 ml",Congelados,https://images.openfoodfacts.org/images/products/007/332/103/7277/front_es.8.200.jpg,off,2026-04-02
 0073360233418,Lacroix line,La Croix,4260,ml,12 x 355 ml,Bebidas,https://images.openfoodfacts.org/images/products/007/336/023/3418/front_es.8.200.jpg,off,2026-11-25
@@ -1114,7 +1119,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0076397007601,Mole Adobo En Frasco,La costeña,350,g,350 g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7601/front_es.15.200.jpg,off,2026-04-02
 0076397007656,Mole Doña Chonita,La Costeña,350,g,350 g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7656/front_es.13.200.jpg,off,2026-04-02
 0076397007700,Doña Chonita,La costeña,350,g,350 g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7700/front_es.13.200.jpg,off,2026-04-02
-0076397007755,Pipián,Doña chonita,350,g,350 g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7755/front_es.17.200.jpg,off,2026-04-02
+0076397007755,Pipián,Doña chonita,350,g,350 g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7755/front_es.17.200.jpg,off,2026-12-23
 0076397007809,Salsa de chile chipotle,Doña Chonita,350,g,350 g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7809/front_es.3.200.jpg,off,2026-01-22
 0076397007908,Salsa de chile pasilla,Doña Chonita,350,g,350g,Abarrotes,https://images.openfoodfacts.org/images/products/007/639/700/7908/front_es.3.200.jpg,off,2026-09-22
 0076397801018,Ate de Guayaba la Costeña,la Costeña,700,g,700 g,Dulces,https://images.openfoodfacts.org/images/products/007/639/780/1018/front_es.5.200.jpg,off,2026-04-02
@@ -1346,7 +1351,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0095200003227,Chocolate,Nestle,360,g,360 g,Dulces,https://images.openfoodfacts.org/images/products/09532227/front_es.8.200.jpg,off,2026-04-02
 0095411001876,Mini Conos De Helado,Brothers Ice Cream,,,,Congelados,https://images.openfoodfacts.org/images/products/009/541/100/1876/front_es.3.200.jpg,off,2026-06-08
 00963503,"Lemon rosemary Chicken, Potato, Dill Carrot",Central Market Meals,,,,Carnes y embutidos,,off,2026-06-30
-0096619000081,Leche Parcialmente Descremada Kirkland,Kirkland Signature,3.78,l,"3,78 L",Abarrotes,https://images.openfoodfacts.org/images/products/009/661/900/0081/front_es.199.200.jpg,off,2026-12-19
+0096619000081,Leche Parcialmente Descremada Kirkland,Kirkland Signature,3.78,l,"3,78 L",Abarrotes,https://images.openfoodfacts.org/images/products/009/661/900/0081/front_es.199.200.jpg,off,2026-12-21
 0096619001996,Pasta De Tomate,Kirkland,,,,Abarrotes,https://images.openfoodfacts.org/images/products/009/661/900/1996/front_es.4.200.jpg,off,2026-04-02
 0096619002054,Tomates En Cubos orgánicos,Kirkland,,,,Otros,,off,2026-04-02
 0096619002061,Salsa de tomate,Kirkland,,,,Abarrotes,https://images.openfoodfacts.org/images/products/009/661/900/2061/front_es.6.200.jpg,off,2026-04-02
@@ -1508,7 +1513,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0197870042336,Salchicha Ahumada Cheddar,Hill Country Fare,,,,Carnes y embutidos,,off,2026-04-02
 0197870044927,Carne para Hamburguesa Sabor Sirloin,Hill Country Fare,,,,Carnes y embutidos,,off,2026-10-02
 0197870050720,Baby Spinach,HEB Organics,,,,Bebés,,off,2026-04-02
-0197870053240,Salsa Blanca Piquín,HEB experts,,,,Abarrotes,,off,2026-02-25
+0197870053240,Salsa Blanca Piquín,HEB experts,,,,Abarrotes,,off,2026-12-27
 0197870053257,Salsa Verde Serrano By Heb Experta,Heb,,,,Abarrotes,,off,2026-04-02
 0197870053264,Salsa Roja Jalapeño,HEB Experts,,,,Abarrotes,,off,2026-06-09
 0197870054995,Chiles Chipotle en Adobo,H-E-B,,,,Abarrotes,,off,2026-12-17
@@ -1911,6 +1916,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0614384000138,F-Diaz Tamarindo,F-diaz,1,l,1 L,Bebidas,https://images.openfoodfacts.org/images/products/061/438/400/0138/front_es.5.200.jpg,off,2026-04-02
 0614384000268,F-Díaz Concentrado de Jamaica,F-diaz,1,l,1 L,Bebidas,https://images.openfoodfacts.org/images/products/061/438/400/0268/front_es.7.200.jpg,off,2026-04-02
 0614384000299,F-diaz Horchata,f-diaz,1,l,1 L,Bebidas,https://images.openfoodfacts.org/images/products/061/438/400/0299/front_es.5.200.jpg,off,2026-04-02
+0615357123502,Specialty Tea - Assorted,Taylors of Harrogate,,,,Otros,https://images.openfoodfacts.org/images/products/061/535/712/3502/front_en.4.200.jpg,off,2026-12-26
 0615919000197,chacatrozo,chacachaca,400,g,400 g,Dulces,https://images.openfoodfacts.org/images/products/061/591/900/0197/front_en.9.200.jpg,off,2026-04-02
 0619684002509,Cuchara Supera Monark,,,,,Otros,,off,2026-03-10
 0619684005012,Tenedor Chico Margarita,,,,,Otros,,off,2026-03-10
@@ -1973,6 +1979,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 06380861,Sirloin Steak Crown Burger,Golden Bull,,,,Otros,,off,2026-04-01
 0638267985909,Italian Jelly Candies,Maria Cristina,,,,Dulces,,off,2026-04-02
 0639114686147,Granola Artesanal,Catequi,,,,Abarrotes,https://images.openfoodfacts.org/images/products/063/911/468/6147/front_es.3.200.jpg,off,2026-04-02
+0641406240005,Green Seedless Grapes,no brand,,,,Otros,,off,2026-12-26
 0641489990347,Liposomal Vitamin c,nutriflair,180,,180 capsules,Higiene personal,https://images.openfoodfacts.org/images/products/064/148/999/0347/front_es.3.200.jpg,off,2025-09-14
 0642744960044,Tortilla De Harina De Trigo Norteña,Superette,,,,Panadería,,off,2026-04-02
 0643131485768,Pachola Res Tradicional,Pacholas,,,,Carnes y embutidos,,off,2026-06-02
@@ -2003,7 +2010,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0648292000041,Gall granola Y Frutos Rojos La Integral,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/064/829/200/0041/front_en.3.200.jpg,off,2026-02-05
 0648292000065,Josefinas,,,,,Otros,https://images.openfoodfacts.org/images/products/064/829/200/0065/front_fr.3.200.jpg,off,2026-10-24
 0648292000096,Bisquets integrales manzana,,,,,Panadería,https://images.openfoodfacts.org/images/products/064/829/200/0096/front_en.3.200.jpg,off,2026-02-05
-0648292000119,Bisquets integrales con chispas sabor chocolate,La Integral,180,g,4 x 45 g,Panadería,https://images.openfoodfacts.org/images/products/064/829/200/0119/front_es.51.200.jpg,off,2026-08-09
+0648292000119,Bisquets integrales con chispas sabor chocolate,La Integral,180,g,4 x 45 g,Panadería,https://images.openfoodfacts.org/images/products/064/829/200/0119/front_es.51.200.jpg,off,2026-12-22
 0648292000270,SLIMBAR Manzana,La Integral,,,,Otros,https://images.openfoodfacts.org/images/products/064/829/200/0270/front_es.3.200.jpg,off,2026-08-28
 0648292000294,Slimbar,La integral,80,g,80 g,Otros,https://images.openfoodfacts.org/images/products/064/829/200/0294/front_es.7.200.jpg,off,2026-04-02
 0648292000331,SLIMBAR Ciruela pasa,La Integral,,,,Otros,https://images.openfoodfacts.org/images/products/064/829/200/0331/front_en.3.200.jpg,off,2026-08-13
@@ -2398,6 +2405,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0730399004937,Ruedas,Volados,,,,Otros,https://images.openfoodfacts.org/images/products/073/039/900/4937/front_en.3.200.jpg,off,2026-04-02
 0730399005132,Chicharrón De Cerdo,Bokados,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/073/039/900/5132/front_es.8.200.jpg,off,2026-07-02
 0730399006122,Golos dulce de fruta con chilito,Bokados,,,,Dulces,https://images.openfoodfacts.org/images/products/073/039/900/6122/front_es.3.200.jpg,off,2026-10-14
+0730399007549,0730399007549,,,,,Otros,https://images.openfoodfacts.org/images/products/073/039/900/7549/front_en.5.200.jpg,off,2026-12-22
 0730399012062,Enre-2,,,,,Botanas,https://images.openfoodfacts.org/images/products/073/039/901/2062/front_fr.8.200.jpg,off,2026-04-02
 0730399018255,Topitos Linaza,Bokados,65,g,65 g,Botanas,https://images.openfoodfacts.org/images/products/073/039/901/8255/front_es.13.200.jpg,off,2026-04-02
 0730399023945,Mix Con Golos,Bokados,,,,Botanas,https://images.openfoodfacts.org/images/products/073/039/902/3945/front_en.3.200.jpg,off,2026-08-26
@@ -2432,7 +2440,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0734448001335,Purgante rojo,,,,,Otros,https://images.openfoodfacts.org/images/products/073/444/800/1335/front_en.4.200.jpg,off,2026-11-01
 0734448060615,Polivit-G,,,,,Otros,https://images.openproductsfacts.org/images/products/073/444/806/0615/front_es.3.200.jpg,opf,2026-11-06
 0734448061056,Iverfull polvo,,,,,Abarrotes,https://images.openproductsfacts.org/images/products/073/444/806/1056/front_es.3.200.jpg,opf,2026-11-06
-0735051016372,Tomato Ketchup,Heinz,397,g,397 g,Enlatados,https://images.openfoodfacts.org/images/products/073/505/101/6372/front_es.31.200.jpg,off,2026-12-03
+0735051016372,Tomato Ketchup,Heinz,397,g,397 g,Enlatados,https://images.openfoodfacts.org/images/products/073/505/101/6372/front_es.31.200.jpg,off,2026-12-26
 0735257002476,Gelatina Gary Naranja,,120,,120,Abarrotes,https://images.openfoodfacts.org/images/products/073/525/700/2476/front_en.5.200.jpg,off,2026-03-08
 0735257002537,Gelatina sabor durazno,D'Gari,,,,Abarrotes,https://images.openfoodfacts.org/images/products/073/525/700/2537/front_en.8.200.jpg,off,2026-07-20
 0735257002612,gelatina,D' Gari,,,,Abarrotes,https://images.openfoodfacts.org/images/products/073/525/700/2612/front_en.5.200.jpg,off,2025-10-22
@@ -2507,6 +2515,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0738824903855,Galbani Mascarpone (Queso crema estilo italiano),Galbarni,226,g,226 g,Lácteos,https://images.openfoodfacts.org/images/products/073/882/490/3855/front_es.9.200.jpg,off,2026-04-02
 0738912022413,Country Fried Beef Steak,Boston Market,374,g,374 g,Congelados,https://images.openfoodfacts.org/images/products/073/891/202/2413/front_es.8.200.jpg,off,2026-04-02
 07395895,Vail,,,,,Otros,https://images.openfoodfacts.org/images/products/07395895/front_fr.3.200.jpg,off,2026-04-02
+0739907000010,Harina de maíz blanco,P.A.N,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/073/990/700/0010/front_es.17.200.jpg,off,2026-12-22
 0739944007638,Cajeta Quemada,Member’s Mark,,,,Dulces,https://images.openfoodfacts.org/images/products/073/994/400/7638/front_es.4.200.jpg,off,2026-11-05
 0739944007669,Gloria,,,,,Otros,,off,2026-03-01
 0739944008567,Rollo de guayaba,,,,,Otros,https://images.openfoodfacts.org/images/products/073/994/400/8567/front_en.3.200.jpg,off,2026-11-05
@@ -2533,7 +2542,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0742033315552,R-15,Clear Nutrition,,,,Otros,https://images.openfoodfacts.org/images/products/074/203/331/5552/front_es.3.200.jpg,off,2026-04-02
 0742033316702,God’s Creatine Creativa Monohidratada Mango,God’s Nutrition,,,,Otros,https://images.openfoodfacts.org/images/products/074/203/331/6702/front_es.3.200.jpg,off,2026-04-02
 0742553053118,Taj Mahal incienso sandalo mistico,,,,,Otros,https://images.openfoodfacts.org/images/products/074/255/305/3118/front_en.3.200.jpg,off,2026-04-02
-0742587040047,Malvavisco cubierto con chocolate,Bremen,,,,Dulces,https://images.openfoodfacts.org/images/products/074/258/704/0047/front_es.4.200.jpg,off,2021-08-19
+0742587040047,Malvavisco cubierto con chocolate,Bremen,,,,Dulces,https://images.openfoodfacts.org/images/products/074/258/704/0047/front_es.4.200.jpg,off,2026-12-24
 0742832182492,Flour tortillas,Coronel,,,,Panadería,,off,2026-04-02
 0742832410908,Tortillas De Maiz,San Martín,,,,Panadería,https://images.openfoodfacts.org/images/products/074/283/241/0908/front_es.3.200.jpg,off,2026-04-02
 0742832436922,Tortillas de maíz,Don Fer,,,,Panadería,,off,2026-10-30
@@ -2545,7 +2554,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0743650003532,gente iron,esmeralda labs,,,,Otros,,off,2025-04-22
 0743895869320,Salsa De Soya,Oriental,,,,Abarrotes,https://images.openfoodfacts.org/images/products/074/389/586/9320/front_es.3.200.jpg,off,2026-12-07
 0744218000000,Pachicleta,Paleta confitada con goma de mascar,26,g,26 g,Dulces,https://images.openfoodfacts.org/images/products/074/421/800/0000/front_es.4.200.jpg,off,2026-10-05
-0744218100014,Gomitas,,,,,Dulces,https://images.openfoodfacts.org/images/products/074/421/810/0014/front_fr.8.200.jpg,off,2026-04-02
+0744218100014,Gomitas,,,,,Dulces,https://images.openfoodfacts.org/images/products/074/421/810/0014/front_fr.8.200.jpg,off,2026-12-24
 0744218100038,Lucky Gummys,Sabores Frutales,1,kg,1 kg,Dulces,,off,2022-02-10
 0744218100120,Manguitos,,1,kg,1 kg,Dulces,https://images.openfoodfacts.org/images/products/074/421/810/0120/front_en.9.200.jpg,off,2026-04-02
 0744218120210,Frutitas,Lucky Gummys,,,,Otros,https://images.openfoodfacts.org/images/products/074/421/812/0210/front_es.4.200.jpg,off,2026-04-02
@@ -2648,7 +2657,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0750258227598,Energy Drink,Jst Wrk Energy,,,,Bebidas,https://images.openfoodfacts.org/images/products/075/025/822/7598/front_en.3.200.jpg,off,2026-04-02
 0750259012681,Jelly,,,,,Otros,,off,2026-04-02
 0750279996558,Orgain chocolate protein shake,Orgain,,,,Higiene personal,,off,2026-04-02
-0750290075553,Nuggets de poulet,Hünkar,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/075/029/007/5553/front_en.3.200.jpg,off,2026-04-02
+0750290075553,Nuggets de poulet,Hünkar,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/075/029/007/5553/front_en.3.200.jpg,off,2026-12-24
 0750300845190,Kakaw,,,,,Otros,https://images.openfoodfacts.org/images/products/075/030/084/5190/front_fr.3.200.jpg,off,2026-04-02
 07503009,Ensalada de Surimi,Productos Ahumados,,,,Carnes y embutidos,,off,2026-09-03
 0750303146003,Mayonnaise fine Recette fouettée aux blancs d’œufs,Amora,,,,Abarrotes,https://images.openfoodfacts.org/images/products/075/030/314/6003/front_en.3.200.jpg,off,2026-04-02
@@ -2862,6 +2871,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0758104007943,Aguas Frescas Guayaba,Bonafont,1.4,l,1.4L,Bebidas,https://images.openfoodfacts.org/images/products/075/810/400/7943/front_es.24.200.jpg,off,2026-10-08
 0758104008391,Levite fresa,Bonafont,1,l,1litro,Bebidas,https://images.openfoodfacts.org/images/products/075/810/400/8391/front_es.8.200.jpg,off,2026-06-16
 0758104448104,Carné de vacances,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/075/810/444/8104/front_fr.3.200.jpg,off,2026-04-02
+0759684031250,Aceite de recino,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/075/968/403/1250/front_es.5.200.jpg,off,2026-12-21
 0759684031663,Aceite con vitamina E,Jaloma,,,,Higiene personal,,off,2024-03-19
 0759684152283,Chupón con miel flor 🌸,,,,,Abarrotes,https://images.openproductsfacts.org/images/products/075/968/415/2283/front_es.3.200.jpg,opf,2026-11-17
 0759684152290,Chupón con miel balón ⚽ contenido 2 pz,,,,,Abarrotes,https://images.openproductsfacts.org/images/products/075/968/415/2290/front_es.3.200.jpg,opf,2026-11-17
@@ -3141,7 +3151,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0811662020004,The m,PVL,,,,Otros,https://images.openfoodfacts.org/images/products/081/166/202/0004/front_en.8.200.jpg,off,2026-11-14
 0811662020080,Whey Protein Vanilla Ice Cream,Mutant,,,,Congelados,https://images.openfoodfacts.org/images/products/081/166/202/0080/front_en.8.200.jpg,off,2026-03-03
 0811836024159,Hydro 100,Usplabs,,,,Otros,https://images.openfoodfacts.org/images/products/081/183/602/4159/front_en.3.200.jpg,off,2026-04-02
-0812397018540,Smoked Venison and Pork Sausage,Prasek’s,14,oz,14 oz,Carnes y embutidos,https://images.openfoodfacts.org/images/products/081/239/701/8540/front_en.8.200.jpg,off,2026-04-15
+0812397018540,Smoked Venison and Pork Sausage,Prasek’s,14,oz,14 oz,Carnes y embutidos,https://images.openfoodfacts.org/images/products/081/239/701/8540/front_en.8.200.jpg,off,2026-12-24
 0812476017037,Mejillones Ahumados Enteros,Crown Prince,106,g,106 g,Enlatados,https://images.openfoodfacts.org/images/products/081/247/601/7037/front_es.6.200.jpg,off,2026-04-02
 0812476017501,Smoked oysters,Crown Prince,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/081/247/601/7501/front_en.16.200.jpg,off,2026-04-02
 0812476017969,Salmón Rosada de Alaska,Crown prince,418,g,418 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/081/247/601/7969/front_es.6.200.jpg,off,2026-04-02
@@ -3327,7 +3337,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 0860012044078,Apple Cinnamon Bar,Buy a Bar Give a Bar,,,,Otros,,off,2026-04-02
 0860012389254,Neap Protein,Neap,,,,Abarrotes,,off,2026-04-23
 0860013190804,Super Greens,LiveItUp,,,,Otros,https://images.openfoodfacts.org/images/products/086/001/319/0804/front_en.34.200.jpg,off,2026-03-06
-0860014767807,Hot Fudge Sundae Protein Toaster Pastry,My Cookie Dealer,,,,Abarrotes,,off,2026-04-02
+0860014767807,Hot Fudge Sundae Protein Toaster Pastry,My Cookie Dealer,,,,Abarrotes,https://images.openfoodfacts.org/images/products/086/001/476/7807/front_en.5.200.jpg,off,2026-12-24
 0860478001745,Dry Rub Spicy Honey,,11,oz,11 oz,Otros,https://images.openfoodfacts.org/images/products/086/047/800/1745/front_fr.3.200.jpg,off,2026-04-02
 0861406418062,Kitkat triple chocolate 41.5g,,,,,Dulces,https://images.openfoodfacts.org/images/products/086/140/641/8062/front_en.3.200.jpg,off,2025-09-02
 0861636474227,Donitas azucaradas,,,,,Otros,,off,2025-12-29
@@ -3649,7 +3659,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 2564047903017,Mezcla Califronia,La Huerta,,,,Abarrotes,,off,2026-04-02
 2564100697822,Pechugas Mezquite Tyson,Tyson,670,g,670 g,Congelados,https://images.openfoodfacts.org/images/products/256/410/069/7822/front_es.7.200.jpg,off,2026-04-02
 2564557235523,Aceite de oliva extra virgen,Vilaflor,750,ml,750 ml,Abarrotes,https://images.openfoodfacts.org/images/products/256/455/723/5523/front_es.3.200.jpg,off,2026-03-28
-2564791669733,te verde,,24,g,24g,Bebidas,https://images.openfoodfacts.org/images/products/256/479/166/9733/front_xx.6.200.jpg,off,2026-08-24
+2564791669733,te verde,,24,g,24g,Bebidas,https://images.openfoodfacts.org/images/products/256/479/166/9733/front_xx.6.200.jpg,off,2026-12-24
 2564871720675,Tafirol paracetamol tableta,,,,,Higiene personal,https://images.openproductsfacts.org/images/products/256/487/172/0675/front_es.3.200.jpg,opf,2026-11-05
 2573434374002,Colchones Naranja,,,,,Otros,,off,2025-11-25
 2580943004054,Bistec Ribe Eye De Res,Wild Fork,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/258/094/300/4054/front_fr.3.200.jpg,off,2026-04-02
@@ -3710,7 +3720,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 3104716100904,Mostaza Dijon,Bornier,,,,Abarrotes,https://images.openfoodfacts.org/images/products/310/471/610/0904/front_es.11.200.jpg,off,2026-04-02
 3104716102540,Mostaza Antigua,Bornier,,,,Abarrotes,,off,2026-04-02
 31285032,Vive 100 ultra,,,,,Otros,https://images.openfoodfacts.org/images/products/31285032/front_en.3.200.jpg,off,2025-06-27
-3161712996146,Bongrain Cheese Brie Bongrain Softy,Ile de France,125,g,125g,Lácteos,https://images.openfoodfacts.org/images/products/316/171/299/6146/front_es.3.200.jpg,off,2026-12-17
+3161712996146,Bongrain Cheese Brie Bongrain Softy,Ile de France,125,g,125g,Lácteos,https://images.openfoodfacts.org/images/products/316/171/299/6146/front_es.3.200.jpg,off,2026-12-23
 31662628,Shredded pizza seasoned toscano chesse,,,,,Lácteos,https://images.openfoodfacts.org/images/products/31662628/front_fr.3.200.jpg,off,2026-04-02
 3168930009191,Doritos Nachos sabor Queso,Doritos,170,g,170 g,Botanas,https://images.openfoodfacts.org/images/products/316/893/000/9191/front_es.71.200.jpg,off,2026-03-16
 3229820782560,Muesli Superfruits,Bjorg,375,g,375 g,Abarrotes,https://images.openfoodfacts.org/images/products/322/982/078/2560/front_es.168.200.jpg,off,2026-11-22
@@ -3757,7 +3767,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 3546874004449,Gomilocas pingüinos,Ricolono,,,,Panadería,https://images.openfoodfacts.org/images/products/354/687/400/4449/front_es.4.200.jpg,off,2025-09-28
 3548044475738,Leche Gansito,Marinela,7.98,oz,7.98 oz,Lácteos,,off,2026-04-02
 3550384841456,chips,,,,,Botanas,,off,2026-04-02
-3560070060252,Mozzarella,Carrefour France,225,g,225 g,Lácteos,https://images.openfoodfacts.org/images/products/356/007/006/0252/front_es.146.200.jpg,off,2026-12-19
+3560070060252,Mozzarella,Carrefour France,225,g,225 g,Lácteos,https://images.openfoodfacts.org/images/products/356/007/006/0252/front_es.146.200.jpg,off,2026-12-23
 3574661393667,hydro boost,neutrogena,,,,Higiene personal,,obf,2024-07-15
 3600542565943,Serum Garnier Express Aclaraiant,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/360/054/256/5943/front_es.6.200.jpg,obf,2026-11-25
 3600900020121,Couscous original Tipiak,Tipiak,250,g,250 g,Abarrotes,https://images.openfoodfacts.org/images/products/360/090/002/0121/front_es.7.200.jpg,off,2026-04-02
@@ -3967,6 +3977,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 5000168008561,Pink Raspberry & Cream Digestives,Digestives,232,g,232g,Panadería,https://images.openfoodfacts.org/images/products/500/016/800/8561/front_en.4.200.jpg,off,2026-06-13
 5000291020706,tanqueray gin,Tanqueray,750,ml,750ml,Bebidas,https://images.openfoodfacts.org/images/products/500/029/102/0706/front_es.4.200.jpg,off,2026-12-11
 5000337400257,Granola arándano y mora azul,Granvita,,,,Abarrotes,,off,2026-04-02
+5000456086110,Dapagliflozina (FORXIGA),,,,,Otros,https://images.openfoodfacts.org/images/products/500/045/608/6110/front_es.3.200.jpg,off,2026-12-24
 50016105,mantequilla gourmet,Gloria,90,g,90 g,Lácteos,https://images.openfoodfacts.org/images/products/50016105/front_es.4.200.jpg,off,2026-04-02
 5010338014131,Agridulce Salsa Para Salteado,Blue Dragon,120,g,120 g,Abarrotes,https://images.openfoodfacts.org/images/products/501/033/801/4131/front_es.12.200.jpg,off,2026-04-02
 5010338015176,Salsa Agridulce,Blue Dragon,235,g,235 g,Abarrotes,https://images.openfoodfacts.org/images/products/501/033/801/5176/front_es.17.200.jpg,off,2026-04-02
@@ -4063,7 +4074,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 5420036973201,Asuntol líquido,,,,,Otros,https://images.openproductsfacts.org/images/products/542/003/697/3201/front_es.3.200.jpg,opf,2026-11-12
 5425013395403,Black Beans,Boni Land,,,,Abarrotes,https://images.openfoodfacts.org/images/products/542/501/339/5403/front_en.3.200.jpg,off,2026-04-02
 54347854,Mante Chox,Bimbo,,,,Otros,,off,2026-04-02
-5449000000996,Coca-Cola Original,Coca-cola Services Sa/nv,330,ml,330 ml,Bebidas,https://images.openfoodfacts.org/images/products/544/900/000/0996/front_en.1129.200.jpg,off,2026-12-17
+5449000000996,Coca-Cola Original,Coca-cola Services Sa/nv,330,ml,330 ml,Bebidas,https://images.openfoodfacts.org/images/products/544/900/000/0996/front_en.1129.200.jpg,off,2026-12-22
 5449000053565,Coca Cola Light,Coca-Cola,1.5,l,"1,5 L",Bebidas,https://images.openfoodfacts.org/images/products/544/900/005/3565/front_fr.56.200.jpg,off,2026-03-20
 5500015718266,cheerios chocolate,Nestlé,430,g,430g,Abarrotes,https://images.openfoodfacts.org/images/products/550/001/571/8266/front_es.3.200.jpg,off,2026-04-02
 5500678051717,Sabritas,,,,,Botanas,https://images.openproductsfacts.org/images/products/550/067/805/1717/front_en.3.200.jpg,opf,2026-10-08
@@ -4952,12 +4963,14 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500435247634,"Dragonblast Aroma a Cedro, Spray Antitranspirante",Old Spice,93,g,93g,Higiene personal,https://images.openbeautyfacts.org/images/products/750/043/524/7634/front_es.3.200.jpg,obf,2026-11-25
 7500435247801,"Secret Gel Invisible Antitranspirante 5x Fresh Defense, Powder Protect Cotton",Secret,45,g,45g,Higiene personal,https://images.openbeautyfacts.org/images/products/750/043/524/7801/front_es.3.200.jpg,obf,2026-11-09
 7500435247986,Pantene Bitamina b3,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/043/524/7986/front_es.3.200.jpg,obf,2026-08-07
+7500435248037,Pro-V Miracles Biotinamina B3 Anticaída Shampoo,Pantene,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/043/524/8037/front_en.3.200.jpg,obf,2026-12-22
 7500435248235,Shampoo sachet cafe 10 ML,,,,,Higiene personal,,off,2026-05-21
 7500435249621,Downy amanecer,,,,,Otros,https://images.openfoodfacts.org/images/products/750/043/524/9621/front_en.3.200.jpg,off,2025-05-19
 7500435251327,Metamucil naranja,,,,,Otros,https://images.openfoodfacts.org/images/products/750/043/525/1327/front_fr.3.200.jpg,off,2025-11-23
 7500435252096,Downy Intense,Downy,540,ml,540 ml,Otros,https://images.openfoodfacts.org/images/products/750/043/525/2096/front_es.3.200.jpg,off,2026-04-25
 7500435252133,Downy Intense Exótico,,,,,Otros,https://images.openfoodfacts.org/images/products/750/043/525/2133/front_es.3.200.jpg,off,2026-07-18
 7500435252164,suavitel downy,downy,,,,Otros,https://images.openfoodfacts.org/images/products/750/043/525/2164/front_es.3.200.jpg,off,2026-06-04
+7500435252218,Amac r c Downy 1 5l,,,,,Otros,,off,2026-12-27
 7500435253796,Head sholders miel,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/043/525/3796/front_es.3.200.jpg,off,2026-03-27
 7500435254021,Downy exótico 1.15,,,,,Otros,https://images.openfoodfacts.org/images/products/750/043/525/4021/front_en.3.200.jpg,off,2026-10-15
 7500435254120,Dawni intense exótico 730 ml,,,,,Otros,,off,2026-03-04
@@ -4971,8 +4984,8 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500435260282,Pro-V Science Molecular Bond Repair Conditioner,Pantene,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/043/526/0282/front_en.3.200.jpg,obf,2026-12-04
 7500435260374,Condicionador Pantene Pro-V Bambu,Pantene,510,ml,510ml,Higiene personal,https://images.openfoodfacts.org/images/products/750/043/526/0374/front_pt.3.200.jpg,off,2026-06-29
 7500437202303,Cavatappi & shrimp scampi,Factor,290,g,290 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/043/720/2303/front_en.4.200.jpg,off,2026-04-02
-7500443001020,bon o bon,,,,,Otros,https://images.openfoodfacts.org/images/products/750/044/300/1020/front_fr.8.200.jpg,off,2026-09-02
-7500443001044,bon o bon chocolate,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/044/300/1044/front_en.3.200.jpg,off,2026-09-02
+7500443001020,bon o bon,,,,,Otros,https://images.openfoodfacts.org/images/products/750/044/300/1020/front_fr.8.200.jpg,off,2026-12-24
+7500443001044,bon o bon chocolate,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/044/300/1044/front_en.3.200.jpg,off,2026-12-24
 7500443001167,Miel arcos,,,,,Abarrotes,,off,2026-03-06
 7500443001181,Cacahuate,Nikolo,21,g,21g,Abarrotes,https://images.openfoodfacts.org/images/products/750/044/300/1181/front_es.19.200.jpg,off,2026-04-02
 7500443001679,gum,,,,,Otros,,off,2026-03-24
@@ -5368,7 +5381,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500464121523,Coco & Cacao,,,,,Otros,https://images.openfoodfacts.org/images/products/750/046/412/1523/front_fr.3.200.jpg,off,2026-04-02
 7500464121530,Barritas Goji & Fresa,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/046/412/1530/front_en.12.200.jpg,off,2026-04-02
 7500464121547,Okko,,,,,Otros,https://images.openfoodfacts.org/images/products/750/046/412/1547/front_fr.3.200.jpg,off,2026-04-02
-7500464121707,Gorditas de Nata,Doña vicky,100,g,100 gr,Otros,https://images.openfoodfacts.org/images/products/750/046/412/1707/front_es.3.200.jpg,off,2026-07-03
+7500464121707,Gorditas de Nata,Doña vicky,100,g,100 gr,Otros,https://images.openfoodfacts.org/images/products/750/046/412/1707/front_es.3.200.jpg,off,2026-12-22
 7500464128409,Probiotic,Prebian,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/046/412/8409/front_en.3.200.jpg,off,2026-04-02
 7500464128416,Prebioticos,Prebian,150,g,150g,Abarrotes,https://images.openfoodfacts.org/images/products/750/046/412/8416/front_es.3.200.jpg,off,2026-12-02
 7500464166142,Brioche para Tostada Francesa,Nativo Baker,,,,Panadería,,off,2026-07-21
@@ -5569,7 +5582,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 75004712,Gerber de durazno,Gerber,,,,Bebés,https://images.openfoodfacts.org/images/products/75004712/front_en.5.200.jpg,off,2026-04-02
 7500471202239,Shredded Beef and Pimento cheese Mac,Factor 75,,,,Lácteos,,off,2026-04-02
 75004767,alimento para lactantes,Gerber,170,g,170g,Bebés,https://images.openfoodfacts.org/images/products/75004767/front_es.7.200.jpg,off,2023-04-29
-7500478000401,Quaker Oats Integral,Quaker,475,g,475 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/800/0401/front_es.37.200.jpg,off,2026-10-22
+7500478000401,Quaker Oats Integral,Quaker,475,g,475 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/800/0401/front_es.37.200.jpg,off,2026-12-27
 7500478000562,Avena 3 Minutos Quaker,Quaker,375,g,375 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/800/0562/front_es.8.200.jpg,off,2026-04-02
 7500478000722,Multibran,Quaker,620,g,620 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/800/0722/front_es.10.200.jpg,off,2026-03-27
 7500478001057,kacang cacahuates,sabritas,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/800/1057/front_es.28.200.jpg,off,2026-12-11
@@ -5616,7 +5629,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500478005635,Crackets,Crackets,95,g,95 g,Panadería,https://images.openfoodfacts.org/images/products/750/047/800/5635/front_es.22.200.jpg,off,2026-09-10
 7500478005765,Churrumais con limoncito,Churrumais,62,g,62 g,Botanas,https://images.openfoodfacts.org/images/products/750/047/800/5765/front_es.12.200.jpg,off,2026-03-27
 7500478005833,bombitos,Gamesa,,,,Otros,https://images.openfoodfacts.org/images/products/750/047/800/5833/front_en.5.200.jpg,off,2025-10-29
-7500478005857,Bizcochitos Gamesa,Gamesa Bizcochitos,150,g,150 g,Panadería,https://images.openfoodfacts.org/images/products/750/047/800/5857/front_es.14.200.jpg,off,2026-04-02
+7500478005857,Bizcochitos Gamesa,Gamesa Bizcochitos,150,g,150 g,Panadería,https://images.openfoodfacts.org/images/products/750/047/800/5857/front_es.14.200.jpg,off,2026-12-21
 7500478006090,Fritos Limón y Sal,Sabritas,265,g,265 g,Botanas,https://images.openfoodfacts.org/images/products/750/047/800/6090/front_es.7.200.jpg,off,2026-04-02
 7500478006144,Galletas de avena integral almendras,Quaker,240,g,240 g,Panadería,https://images.openfoodfacts.org/images/products/750/047/800/6144/front_es.13.200.jpg,off,2026-04-02
 7500478006168,Galletas De Avena Integral Sabor Vainilla,Quaker,,,,Panadería,https://images.openfoodfacts.org/images/products/750/047/800/6168/front_fr.3.200.jpg,off,2026-04-02
@@ -5765,7 +5778,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500478024537,Galletas Emperador Senzo,Gamesa,,,,Panadería,https://images.openfoodfacts.org/images/products/750/047/802/4537/front_en.3.200.jpg,off,2026-04-02
 7500478024650,Flipy,Gamesa,45,,45,Panadería,https://images.openfoodfacts.org/images/products/750/047/802/4650/front_en.3.200.jpg,off,2025-10-06
 7500478024681,Cacahuetes Japoneses,Karate,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/802/4681/front_fr.12.200.jpg,off,2026-11-01
-7500478024711,Flaming hot Cheetos (mexico),,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/802/4711/front_en.15.200.jpg,off,2026-11-26
+7500478024711,Flaming hot Cheetos (mexico),,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/802/4711/front_en.15.200.jpg,off,2026-12-21
 7500478024827,Original Sabritas,Sabritas,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/802/4827/front_en.5.200.jpg,off,2026-07-23
 7500478024926,Galletas Delicias,Gamesa,,,,Panadería,https://images.openfoodfacts.org/images/products/750/047/802/4926/front_en.3.200.jpg,off,2026-04-02
 7500478025039,Barra de avena integral 0% chocolate amargo,Quaker,115,g,115g,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/802/5039/front_es.27.200.jpg,off,2026-12-18
@@ -6095,7 +6108,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500478050604,Sabritas brisket,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/805/0604/front_es.3.200.jpg,off,2026-09-03
 7500478050611,Sabritas mundial maple,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/805/0611/front_en.3.200.jpg,off,2026-07-26
 7500478050635,Brisket Americano,Sabritas,,,,Otros,,off,2026-04-28
-7500478050765,Mini Crackets Sándwich Salsa Picante,Gamesa,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/805/0765/front_es.4.200.jpg,off,2026-10-06
+7500478050765,Mini Crackets Sándwich Salsa Picante,Gamesa,,,,Panadería,https://images.openfoodfacts.org/images/products/750/047/805/0765/front_es.4.200.jpg,off,2026-12-24
 7500478050789,Fritos Salsa Negra,Sabritas,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/805/0789/front_en.3.200.jpg,off,2026-09-19
 7500478051380,Avena 3 Minutos,Quaker,,,,Abarrotes,,off,2026-09-17
 7500478051397,3 Minutos,Quaker,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/047/805/1397/front_es.3.200.jpg,off,2026-08-06
@@ -6109,10 +6122,12 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500478051717,Sabritas gran malo,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/805/1717/front_en.3.200.jpg,off,2026-10-03
 7500478051748,Doritos Flaming Gran Malo,Doritos,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/805/1748/front_es.4.200.jpg,off,2026-09-07
 7500478051984,emperador senzo,,,,,Otros,https://images.openfoodfacts.org/images/products/750/047/805/1984/front_es.3.200.jpg,off,2026-12-07
+7500478052004,Harina Para Hot Cajes,Gamesa,,,,Abarrotes,,off,2026-12-22
 7500478052042,Tostitos Más Sabor Salsa Verde,Tostitos,,,,Panadería,https://images.openfoodfacts.org/images/products/750/047/805/2042/front_es.3.200.jpg,off,2026-12-06
 7500478052271,Pizzerolas 41g,,,,,Otros,,off,2026-12-09
 7500478052479,Doritos,Doritos,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/805/2479/front_es.4.200.jpg,off,2026-08-18
 7500478052486,Doritos chipotle aumado 58g,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/047/805/2486/front_en.3.200.jpg,off,2026-10-26
+7500478053391,Chicharrón,Sabritas,,,,Carnes y embutidos,,off,2026-12-27
 7500478516773,Sabritas está cremas y cebolla,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/047/851/6773/front_es.3.200.jpg,off,2026-11-25
 7500478952397,Mini Emperador Chocolate,Gamesa,,,,Dulces,https://images.openfoodfacts.org/images/products/750/047/895/2397/front_en.3.200.jpg,off,2024-11-14
 75004996,Espaven (simeticona) suspensión gotas,valeant,,,,Otros,https://images.openfoodfacts.org/images/products/75004996/front_en.4.200.jpg,off,2026-11-04
@@ -6152,7 +6167,9 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500525357205,Chocolate chip waffles,,,,,Panadería,,off,2026-04-02
 7500525359711,Curry,,,,,Otros,,off,2026-04-02
 7500525373786,espirulina,,,,,Otros,,off,2026-05-19
+7500525375650,Aderezo para Nacho 500 g,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/052/537/5650/front_es.3.200.jpg,off,2026-12-21
 7500525393814,fritura de harina precissimo,precissimo,300,,300,Botanas,,off,2026-04-19
+7500525396969,Aderezo para nachos 1 kg,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/052/539/6969/front_es.3.200.jpg,off,2026-12-21
 7500525420350,Papas Onduladas,Valley Foods,,,,Botanas,,off,2026-04-02
 7500525420640,Duraznos mitades,Valley Foods,,,,Otros,https://images.openfoodfacts.org/images/products/750/052/542/0640/front_en.3.200.jpg,off,2026-04-02
 7500525430649,ajo picado,valle foods,226,,226,Otros,https://images.openfoodfacts.org/images/products/750/052/543/0649/front_es.3.200.jpg,off,2025-04-12
@@ -6285,8 +6302,8 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500525571731,Risotto a la trufa,Valley foods,175,g,175g,Otros,https://images.openfoodfacts.org/images/products/750/052/557/1731/front_es.3.200.jpg,off,2026-02-16
 7500525571762,mac & cheese al pesto,Valley foods,184,g,184g,Lácteos,https://images.openfoodfacts.org/images/products/750/052/557/1762/front_es.3.200.jpg,off,2026-02-16
 7500525577726,Queso Ibérico Semicurado,Valley Foods,,,,Lácteos,,off,2026-04-02
-7500525594259,Fresh Queso Crema,Valley Foods,,,,Lácteos,,off,2026-04-02
-7500525594266,Light Fresh Queso Crema Reducido en Grasa,Valley Foods,,,,Lácteos,,off,2026-12-02
+7500525594259,Queso crema VF,Valley Foods,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/052/559/4259/front_es.5.200.jpg,off,2026-12-21
+7500525594266,Queso crema reducido en grasa,Valley Foods,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/052/559/4266/front_es.7.200.jpg,off,2026-12-21
 7500525594297,Queso americano precissimo 140 gramos,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/052/559/4297/front_es.3.200.jpg,off,2026-11-29
 7500525594303,Queso americano precissimo 280 g,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/052/559/4303/front_es.3.200.jpg,off,2026-11-29
 7500525607720,Perlas multicolores,Valley Foods,99,g,99 g,Otros,,off,2025-11-20
@@ -6324,6 +6341,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500525919953,crispy nuts,valley foods,,,,Otros,,off,2026-01-02
 7500525919960,Krispy nuts,valle foods,150,,150,Otros,https://images.openfoodfacts.org/images/products/750/052/591/9960/front_es.3.200.jpg,off,2025-05-09
 7500525919977,crispy nuts 20pz,valley foods,250,g,250g,Otros,https://images.openfoodfacts.org/images/products/750/052/591/9977/front_es.3.200.jpg,off,2026-04-11
+7500525935168,Imitación queso crema,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/052/593/5168/front_es.3.200.jpg,off,2026-12-21
 7500525981035,Jalapeños enteros,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/052/598/1035/front_es.3.200.jpg,off,2025-03-07
 7500525981042,Jalapeños enteros,Valley Foods,380,g,380g,Abarrotes,https://images.openfoodfacts.org/images/products/750/052/598/1042/front_es.3.200.jpg,off,2025-11-20
 7500525981059,Jalapeños enteros,Valley Foods,780,g,780g,Abarrotes,,off,2025-11-20
@@ -6492,7 +6510,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500608001872,Okko avellana,,,,,Otros,https://images.openfoodfacts.org/images/products/750/060/800/1872/front_en.3.200.jpg,off,2026-10-23
 7500608001933,Okko almendra rebanada,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/060/800/1933/front_en.3.200.jpg,off,2026-10-23
 7500608001957,Proteina Vegana,Okko,,,,Abarrotes,,off,2026-09-22
-7500608001964,Vegan Protein Deep Chocolate,Okko,,,,Dulces,,off,2026-03-15
+7500608001964,Vegan Protein Deep Chocolate,Okko,,,,Dulces,,off,2026-12-23
 7500608002039,Chía,Okko,,,,Abarrotes,,off,2026-06-08
 7500608002077,Not Sugar Endulzante natural,okko súperfoods,,,,Abarrotes,,off,2026-01-03
 7500608003074,Cacao Puro,Okkosuperfoods,,,,Otros,,off,2026-10-07
@@ -6629,13 +6647,14 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500810012284,Papatinas,,,,,Otros,,off,2026-04-02
 7500810012703,Bimbollos Brioche,Bimbo brioche,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/081/001/2703/front_es.4.200.jpg,off,2026-09-05
 7500810012925,Tortillinas,Tía Rosa Tortillinas Parilleras,,,,Panadería,https://images.openfoodfacts.org/images/products/750/081/001/2925/front_es.14.200.jpg,off,2026-04-02
-7500810013175,BIG mix,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/081/001/3175/front_es.3.200.jpg,off,2026-07-02
+7500810013175,BIG mix,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/081/001/3175/front_es.3.200.jpg,off,2026-12-22
 7500810013182,75,Bar el,,,,Otros,https://images.openfoodfacts.org/images/products/750/081/001/3182/front_en.5.200.jpg,off,2026-04-02
 7500810013199,Bigmix fuego,Barcel,75,g,75g,Botanas,https://images.openfoodfacts.org/images/products/750/081/001/3199/front_es.5.200.jpg,off,2026-04-02
 7500810013205,bigmix,barcel,80,g,80g,Otros,,off,2025-06-08
 7500810013236,Big Mix Queso 55g,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/081/001/3236/front_es.3.200.jpg,off,2026-06-09
 7500810013564,Pop queso cheddar,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/081/001/3564/front_en.4.200.jpg,off,2026-11-01
 7500810014004,Sponch piña,Gamesa,,,,Otros,https://images.openfoodfacts.org/images/products/750/081/001/4004/front_es.4.200.jpg,off,2025-01-05
+7500810014356,papa Barcel toreadas,,,,,Otros,https://images.openfoodfacts.org/images/products/750/081/001/4356/front_es.3.200.jpg,off,2026-12-22
 7500810014721,Barritas Fresa,Marinela,,,,Dulces,https://images.openfoodfacts.org/images/products/750/081/001/4721/front_es.23.200.jpg,off,2026-10-28
 7500810014738,Barritas de Piña,Marinela,75,g,75g,Abarrotes,https://images.openfoodfacts.org/images/products/750/081/001/4738/front_es.17.200.jpg,off,2026-10-03
 7500810014745,Barritas Moras,barritas,,,,Panadería,,off,2026-04-02
@@ -6694,6 +6713,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500810022405,Takis Fuego,Barcel,,,,Botanas,,off,2026-04-02
 7500810022481,Takis original 240 g,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/081/002/2481/front_es.3.200.jpg,off,2026-11-25
 7500810022504,Blue Heat Takis,Barcel,94,mg,94mg,Botanas,,off,2026-08-03
+7500810022566,Takis Originales,Takis,,,,Botanas,,off,2026-12-27
 7500810022665,Natural,Bimbo,612,g,612 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/081/002/2665/front_es.12.200.jpg,off,2026-09-16
 7500810022702,Pan De Centeno,Orowheat,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/081/002/2702/front_es.5.200.jpg,off,2026-09-05
 7500810022719,12 Grain,Wonder,,,,Otros,,off,2026-04-24
@@ -6837,7 +6857,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500810040478,fruti sponch,marinela,124,g,124g,Otros,https://images.openfoodfacts.org/images/products/750/081/004/0478/front_es.3.200.jpg,off,2026-03-02
 7500810040515,Panque Bimbo Hershey,Bimbo,,,,Panadería,https://images.openfoodfacts.org/images/products/750/081/004/0515/front_en.3.200.jpg,off,2026-04-06
 7500810041086,Takis booking ranch,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/081/004/1086/front_es.3.200.jpg,off,2026-11-25
-7500810041208,Takis nacho 200 gr,,200,g,200g,Botanas,https://images.openfoodfacts.org/images/products/750/081/004/1208/front_en.6.200.jpg,off,2026-09-06
+7500810041208,Takis nacho 200 gr,,200,g,200g,Abarrotes,https://images.openfoodfacts.org/images/products/750/081/004/1208/front_en.6.200.jpg,off,2026-12-24
 7500810041284,Triki Trakes HERSHEY'S XL,Marinela,,,,Otros,,off,2026-12-04
 7500810041307,Takis Intense Nacho,Barcel,,,,Botanas,,off,2026-03-25
 7500810041512,Intense Nacho,Takis,,,,Otros,,off,2026-03-13
@@ -6920,6 +6940,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 75008383,Fresca Toronja,,,,,Otros,https://images.openfoodfacts.org/images/products/75008383/front_en.3.200.jpg,off,2022-07-01
 7500840202433,Gorgonzola Butter Filet Mignon,Factor75,,,,Otros,,off,2026-04-02
 7500840723228,Cheddar Mature,,,,,Otros,https://images.openfoodfacts.org/images/products/750/084/072/3228/front_fr.3.200.jpg,off,2026-07-11
+7500841000984,banana foster,,,,,Otros,,off,2026-12-22
 7500846202338,Stroganoff style beef burger,Factor,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/084/620/2338/front_en.3.200.jpg,off,2026-04-02
 7500846202345,Stroganoff style beef burger,Factor,,,,Carnes y embutidos,,off,2026-04-02
 7500846446138,Sirop de menthe,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/084/644/6138/front_fr.3.200.jpg,off,2026-12-07
@@ -6928,9 +6949,9 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7500880000150,Pepita de calabaza,Buenahora,1,kg,1kg,Otros,https://images.openfoodfacts.org/images/products/750/088/000/0150/front_de.3.200.jpg,off,2022-07-18
 7500896007174,Pluma Stylus Capacitiva Blanca,BRobotix,1,,1,Otros,,opf,2026-09-07
 7500897202417,Roasted Red Pepper Tortellini & Italian sausage,Factor,,,,Otros,https://images.openfoodfacts.org/images/products/750/089/720/2417/front_en.3.200.jpg,off,2026-04-02
-75009076,Gelatina de agua Dany sabor fresa,Danone,125,g,125 g,Abarrotes,https://images.openfoodfacts.org/images/products/75009076/front_es.8.200.jpg,off,2026-09-29
+75009076,Gelatina de agua Dany sabor fresa,Danone,125,g,125 g,Abarrotes,https://images.openfoodfacts.org/images/products/75009076/front_es.8.200.jpg,off,2026-12-27
 75009083,Dany Piña Danone,Danone,125,g,125 g,Abarrotes,https://images.openfoodfacts.org/images/products/75009083/front_es.6.200.jpg,off,2026-09-29
-75009090,Gelatina de agua Dany sabor limón,Danone,125,g,125 g,Bebidas,https://images.openfoodfacts.org/images/products/75009090/front_es.20.200.jpg,off,2026-09-29
+75009090,Gelatina de agua Dany sabor limón,Danone,125,g,125 g,Bebidas,https://images.openfoodfacts.org/images/products/75009090/front_es.20.200.jpg,off,2026-12-27
 7500921202345,Salsa Verde shredded beef,Factor,,,,Carnes y embutidos,,off,2026-04-02
 75009250,Cerveza Carta Blanca,Carta Blanca,,,,Bebidas,,off,2026-01-24
 7500925006772,Vinagre De Arroz,Unkai,,,,Abarrotes,,off,2026-12-03
@@ -7042,7 +7063,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501000264834,Chipotles sabor chipotle y queso,Barcel,52,g,52 g,Botanas,https://images.openfoodfacts.org/images/products/750/100/026/4834/front_es.11.200.jpg,off,2026-04-02
 7501000264841,Tostachos sabor Queso Jalapeño,Barcel,65,g,65 g,Botanas,https://images.openfoodfacts.org/images/products/750/100/026/4841/front_es.12.200.jpg,off,2026-04-02
 7501000266203,Chips sal,Barcel,170,g,170 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/026/6203/front_es.20.200.jpg,off,2026-11-26
-7501000266234,Chips Jalapeno Barcel 170GR,Barcel,170,g,170 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/026/6234/front_es.8.200.jpg,off,2026-09-03
+7501000266234,Chips Jalapeno Barcel 170GR,Barcel,170,g,170 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/026/6234/front_es.8.200.jpg,off,2026-12-22
 7501000278404,Paleta payaso,Ricolino,145,g,145g,Dulces,https://images.openfoodfacts.org/images/products/750/100/027/8404/front_es.20.200.jpg,off,2026-03-28
 7501000300716,Roles,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/100/030/0716/front_en.3.200.jpg,off,2025-05-28
 7501000300730,Pan Multigrano Linaza Chico Bimbo 540GR,Bimbo,610,g,610 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/030/0730/front_es.25.200.jpg,off,2026-03-27
@@ -7135,7 +7156,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501000645954,Chokis Brownie,Chokies,,,,Otros,,off,2026-04-02
 7501000649266,Chocolatines,,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/064/9266/front_en.5.200.jpg,off,2022-07-16
 7501000649419,Animalitos,Gamesa,500,g,500 g,Panadería,https://images.openfoodfacts.org/images/products/750/100/064/9419/front_es.3.200.jpg,off,2026-04-02
-7501000649754,Pan Blanco,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/100/064/9754/front_en.3.200.jpg,off,2022-06-08
+7501000649754,Pan Blanco,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/064/9754/front_en.3.200.jpg,off,2026-12-24
 7501000650538,Emperador Piruetas,Gamesa,573,g,573 g,Panadería,https://images.openfoodfacts.org/images/products/750/100/065/0538/front_es.8.200.jpg,off,2026-04-02
 7501000650552,Flor de naranjo,Gamesa,600,g,600 g,Panadería,https://images.openfoodfacts.org/images/products/750/100/065/0552/front_es.26.200.jpg,off,2026-04-02
 7501000650811,Cremaz,Gamesa,,,,Otros,,off,2026-04-02
@@ -7238,7 +7259,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501002202346,ZWan,,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/220/2346/front_es.3.200.jpg,off,2024-08-01
 7501002202445,Manchego reducido en grasa,Caperucita,,,,Lácteos,,off,2026-04-02
 7501002202476,Queso Manchego Rebanado,Caperucita,400,g,400 gr,Lácteos,https://images.openfoodfacts.org/images/products/750/100/220/2476/front_es.3.200.jpg,off,2026-12-03
-7501002202506,Queso Manchego,Zwan,,,,Lácteos,,off,2026-04-02
+7501002202506,Queso Manchego,Zwan,,,,Lácteos,,off,2026-12-24
 7501002202520,zwan manchego,Zwan Premium,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/100/220/2520/front_es.3.200.jpg,off,2026-03-28
 7501002203497,Panela zwan 400,Qualtia Alimentos Operaciones S. de R.l. de C.v.,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/100/220/3497/front_es.3.200.jpg,off,2026-11-09
 7501002203503,Queso Panela premium,Zwan,400,g,400g,Lácteos,https://images.openfoodfacts.org/images/products/750/100/220/3503/front_es.17.200.jpg,off,2026-04-02
@@ -7308,7 +7329,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501003106612,Mexican city tacos kit,Herdez,,,,Otros,,off,2026-04-02
 7501003106629,Con today confianza es,Herdez,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/310/6629/front_en.4.200.jpg,off,2026-04-02
 7501003106636,Barbabacoa taco kit,,,,,Otros,,off,2026-04-02
-7501003106964,Tomates Molidos Condimentados,Herdez,,,,Otros,,off,2026-04-02
+7501003106964,Tomates Molidos Condimentados,Herdez,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/310/6964/front_en.5.200.jpg,off,2026-12-23
 7501003107206,Atun Herdez Express sin soya - Herdez - Herdez - Herdez - Herdez,Herdez,,,,Enlatados,,off,2026-04-02
 7501003107480,Salsa Tatemada Y Mortajada Roja,Herdez,,,,Abarrotes,,off,2026-04-02
 7501003107817,Crema de elote Herdez,Herdez,430,g,430 g,Enlatados,https://images.openfoodfacts.org/images/products/750/100/310/7817/front_es.8.200.jpg,off,2026-04-02
@@ -7647,7 +7668,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501006523959,Salsa de tomate para pasta Tradicional,ConAgra Foods México S.A. de C.V.,360,g,360 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/652/3959/front_es.11.200.jpg,off,2026-11-24
 7501006523966,Salsa Con Champiñones,Hunts,360,g,360 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/652/3966/front_es.7.200.jpg,off,2026-04-02
 7501006523973,Salsa de Tomate Para Pasta a Los 4 Quesos,Hunt's,360,g,360 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/652/3973/front_es.19.200.jpg,off,2026-06-18
-7501006527131,AcII xquitez,,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/652/7131/front_en.3.200.jpg,off,2026-05-02
+7501006527131,AcII xquitez,,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/652/7131/front_en.3.200.jpg,off,2026-12-26
 7501006527803,Salsashunts barbecue chipotle,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/652/7803/front_en.3.200.jpg,off,2026-10-24
 7501006530285,mermelada de fresas,Del Monte,270,g,270g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/653/0285/front_en.5.200.jpg,off,2026-06-22
 7501006531534,BBQ Habanero,Hunt's,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/653/1534/front_es.4.200.jpg,off,2026-10-24
@@ -8032,7 +8053,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501008065792,rice krispies,Kellogg's,136,g,136g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/806/5792/front_es.3.200.jpg,off,2025-10-20
 7501008066218,cereal special K original,Kellogg's,120,g,120g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/806/6218/front_es.3.200.jpg,off,2025-08-18
 7501008066232,Kellogg Original Less Sugar Cereal,Kellogg's,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/806/6232/front_es.3.200.jpg,off,2026-12-06
-7501008066270,Original,Special K,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/806/6270/front_en.4.200.jpg,off,2026-04-07
+7501008066270,Original,Special K,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/806/6270/front_en.4.200.jpg,off,2026-12-23
 7501008066324,Cornpops,Kellogg's,450,g,450g,Abarrotes,https://images.openfoodfacts.org/images/products/750/100/806/6324/front_en.4.200.jpg,off,2026-10-18
 7501008066331,Corn Pops,Kellogg’s,,,,Otros,https://images.openfoodfacts.org/images/products/750/100/806/6331/front_en.3.200.jpg,off,2026-04-02
 7501008066379,Froot Loops pop,Kellogg's,250,g,250g,Otros,https://images.openfoodfacts.org/images/products/750/100/806/6379/front_es.3.200.jpg,off,2025-03-28
@@ -8250,7 +8271,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501011115231,Doritos Nachos,Doritos,370,g,370 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/111/5231/front_es.7.200.jpg,off,2026-12-06
 7501011115590,Sabritas Crema y Especias,Sabritas,170,g,170 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/111/5590/front_es.15.200.jpg,off,2026-11-01
 7501011115606,Papas Original Sal Fritas,Sabritas,240,g,240 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/111/5606/front_es.34.200.jpg,off,2026-04-02
-7501011115613,Papas Original Sal Fritas,Sabritas,,,,Botanas,https://images.openfoodfacts.org/images/products/750/101/111/5613/front_fr.5.200.jpg,off,2026-03-26
+7501011115613,Papas Original Sal Fritas,Sabritas,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/111/5613/front_fr.5.200.jpg,off,2026-12-22
 7501011115675,Ruffles Queso,Sabritas,400,g,400 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/111/5675/front_es.7.200.jpg,off,2026-04-02
 7501011116252,Fritos,Sabritas,53,g,53 g,Botanas,https://images.openfoodfacts.org/images/products/750/101/111/6252/front_es.22.200.jpg,off,2026-04-02
 7501011118119,Sabritas cremas y especies,Sabritas,48,g,48g,Lácteos,https://images.openfoodfacts.org/images/products/750/101/111/8119/front_es.4.200.jpg,off,2025-01-12
@@ -8347,7 +8368,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501011154865,Paketaxo Botanero,Sabritas,270,g,270 g,Botanas,https://images.openfoodfacts.org/images/products/750/101/115/4865/front_es.22.200.jpg,off,2026-12-08
 7501011154902,Pake-taxo Sabritas Botana Mezcladito Mezcladito,Sabritas,280,g,280 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/115/4902/front_es.37.200.jpg,off,2026-11-12
 7501011155008,Pake Taxo Quexo,sabritas,215,g,215 g,Botanas,https://images.openfoodfacts.org/images/products/750/101/115/5008/front_es.43.200.jpg,off,2026-12-08
-7501011155022,Paketaxo,Doritos,,,,Otros,https://images.openfoodfacts.org/images/products/750/101/115/5022/front_en.3.200.jpg,off,2026-06-09
+7501011155022,Paketaxo,Doritos,,,,Otros,https://images.openfoodfacts.org/images/products/750/101/115/5022/front_en.3.200.jpg,off,2026-12-23
 7501011155343,Cheetos palomitas,Sabritas,29,g,29g,Botanas,https://images.openfoodfacts.org/images/products/750/101/115/5343/front_es.6.200.jpg,off,2026-09-03
 7501011159242,Receta Crujiente! Flamn' Hot,Sabritas,49,g,49 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/115/9242/front_es.7.200.jpg,off,2023-07-25
 7501011159266,Receta Crujiente Flamin Hot,Sabritas,170,g,170 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/115/9266/front_es.15.200.jpg,off,2026-04-02
@@ -8871,7 +8892,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501017051489,Rodajas de chile Serrano Toreado con cebolla,La Costena,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/1489/front_es.5.200.jpg,off,2026-03-27
 7501017051496,Chiles toreados La Costeña,La Costeña,220,g,220 g,Enlatados,https://images.openfoodfacts.org/images/products/750/101/705/1496/front_es.7.200.jpg,off,2026-04-02
 7501017051847,Salsa Chile de Arbol,La Costena,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/1847/front_fr.3.200.jpg,off,2026-04-02
-7501017051854,Salsa chile serrano,La Costena,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/1854/front_fr.3.200.jpg,off,2026-04-02
+7501017051854,Salsa chile serrano,La Costeña,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/1854/front_fr.3.200.jpg,off,2026-12-24
 7501017051861,Salsa tres chiles,La Costena,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/1861/front_fr.3.200.jpg,off,2026-10-07
 7501017051878,Mole verde,La Costeña,225,g,225 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/1878/front_es.3.200.jpg,off,2024-05-23
 7501017052158,Mole con chocolate,La Costena,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/705/2158/front_fr.9.200.jpg,off,2026-03-18
@@ -8928,7 +8949,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501017660728,Sauce piqante 🌶️,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/766/0728/front_fr.3.200.jpg,off,2023-04-21
 7501017660735,Caribbean Hot Sauce,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/766/0735/front_de.3.200.jpg,off,2022-03-07
 7501017660742,Chile habanero,El Yucateco,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/766/0742/front_es.10.200.jpg,off,2022-08-01
-7501017660759,Salsa el yucateco,,88,ml,4 x 22 ml,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/766/0759/front_fr.3.200.jpg,off,2026-03-26
+7501017660759,Salsa el yucateco,,88,ml,4 x 22 ml,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/766/0759/front_fr.3.200.jpg,off,2026-12-24
 7501017660841,Habanero y Piña Asada,El Yucateco,,,,Abarrotes,,off,2026-04-29
 7501017660896,Marisquera Black,El Yucateco,,,,Otros,https://images.openfoodfacts.org/images/products/750/101/766/0896/front_en.3.200.jpg,off,2026-02-23
 7501017660902,Habanero & Grilled Pinapple Hot Sauce,El Yucateco,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/101/766/0902/front_en.3.200.jpg,off,2026-10-12
@@ -9026,7 +9047,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501018322120,Pasta Lengua,La Moderna,,,,Abarrotes,,off,2026-04-02
 7501018508197,Alcaparras La Pasiega,La Pasiega,100,g,100 g,Enlatados,https://images.openfoodfacts.org/images/products/750/101/850/8197/front_es.7.200.jpg,off,2026-04-02
 7501019006371,Saba invisible delgada,,,,,Otros,https://images.openfoodfacts.org/images/products/750/101/900/6371/front_es.3.200.jpg,off,2026-10-01
-7501019006623,Toalla nocturna Saba,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/101/900/6623/front_es.27.200.jpg,obf,2026-08-10
+7501019006623,Saba nocturnas sin alas,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/101/900/6623/front_es.27.200.jpg,obf,2026-12-26
 7501019030345,Saba manzanilla,,,,,Otros,,off,2026-03-12
 7501019030352,Toalla sanitaria manzanilla,,,,,Higiene personal,,off,2026-03-17
 7501019030611,Saba comfort manzanilla 10 toallas,,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/101/903/0611/front_es.4.200.jpg,off,2024-01-13
@@ -9152,7 +9173,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501020542134,Leche en polvo,Nutri leche,120,g,120 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/054/2134/front_es.13.200.jpg,off,2026-04-02
 7501020542820,Queso Panela Los Volcanes,Zwan Premium,,,,Lácteos,,off,2026-05-17
 7501020543032,Leche sabor chocolate,Borden,330,ml,330 ml,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/054/3032/front_es.9.200.jpg,off,2026-04-02
-7501020544398,Nutri deslactosada,Nutri,1,l,1 L,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/054/4398/front_es.40.200.jpg,off,2026-09-29
+7501020544398,Nutri deslactosada,Nutri,1,l,1 L,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/054/4398/front_es.40.200.jpg,off,2026-12-21
 7501020544404,Crema Reducida en Grasa,Alpura,450,ml,450 ml,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/054/4404/front_es.17.200.jpg,off,2026-04-02
 7501020544596,Choco lala,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/102/054/4596/front_es.4.200.jpg,off,2026-09-22
 7501020544640,Chiquitín 8 pack,Chiquitín,336,g,336 g,Lácteos,https://images.openfoodfacts.org/images/products/750/102/054/4640/front_es.8.200.jpg,off,2026-04-02
@@ -9348,6 +9369,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501020565867,Natilla duo vainilla,Lala,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/056/5867/front_es.3.200.jpg,off,2023-10-17
 7501020565911,Lala deslactosada,Lala,1,l,1 l,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/056/5911/front_es.22.200.jpg,off,2026-12-13
 7501020565928,Leche descremada deslactosada,Lala,1,l,1 l,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/056/5928/front_es.41.200.jpg,off,2026-09-29
+7501020565935,Leche entera ultrapasteurizada adicionada con vitaminas A y D,Lala,1,l,1 l,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/056/5935/front_es.48.200.jpg,off,2026-12-21
 7501020565959,leche semidescremada lala,lala,33.81,oz,33.81oz,Abarrotes,https://images.openfoodfacts.org/images/products/750/102/056/5959/front_es.17.200.jpg,off,2026-04-02
 7501020566031,Lala entera,Lala,1,l,12 unidades de 1 L,Lácteos,,off,2024-07-28
 7501020566376,Turkey Sausage,Lala Pro 100,500,g,500g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/102/056/6376/front_es.7.200.jpg,off,2026-04-02
@@ -9733,6 +9755,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501024530540,Hersey cero azúcar barra de repostería chocolate amargo sin azúcar,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/102/453/0540/front_es.5.200.jpg,off,2026-11-19
 7501024544295,Hershey's almonds,Hershey's México,60,g,60g,Otros,https://images.openfoodfacts.org/images/products/750/102/454/4295/front_en.10.200.jpg,off,2026-10-22
 7501024546138,kisses cereza,,,,,Otros,https://images.openfoodfacts.org/images/products/750/102/454/6138/front_en.5.200.jpg,off,2026-12-15
+7501024546459,Kisses Vainilla Y Chocolate,Hershey's,,,,Dulces,https://images.openfoodfacts.org/images/products/750/102/454/6459/front_es.4.200.jpg,off,2026-12-25
 7501024546473,chocolate sin azúcar con almendras,hersheys,15,g,15g,Dulces,https://images.openfoodfacts.org/images/products/750/102/454/6473/front_es.6.200.jpg,off,2026-11-02
 7501024547548,chocolate Turín 70 cacao,Turin,18,,18,Dulces,https://images.openfoodfacts.org/images/products/750/102/454/7548/front_es.4.200.jpg,off,2026-04-02
 7501024548224,Whoppers,The Hershey Company,49,g,49g,Dulces,https://images.openfoodfacts.org/images/products/750/102/454/8224/front_es.4.200.jpg,off,2026-04-02
@@ -9971,7 +9994,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501030429586,Pastisetas Suandy,Suandy,94,g,94 g,Panadería,https://images.openfoodfacts.org/images/products/750/103/042/9586/front_es.9.200.jpg,off,2026-04-02
 7501030429715,pastisetas chocolate,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/103/042/9715/front_es.3.200.jpg,off,2026-04-13
 7501030429890,Polvorones Cappuccino Marinela,Bimbo,111,g,111 g,Panadería,https://images.openfoodfacts.org/images/products/750/103/042/9890/front_es.9.200.jpg,off,2026-09-09
-7501030429944,Polvorones bites,Marinela,,,,Panadería,https://images.openfoodfacts.org/images/products/750/103/042/9944/front_es.3.200.jpg,off,2024-03-10
+7501030429944,Polvorones bites,Marinela,,,,Panadería,https://images.openfoodfacts.org/images/products/750/103/042/9944/front_es.3.200.jpg,off,2026-12-24
 7501030430155,Galleta gansito,Gansito,43,g,43 g,Panadería,https://images.openfoodfacts.org/images/products/750/103/043/0155/front_es.4.200.jpg,off,2021-08-19
 7501030430421,Tortillas de harina Tía Rosa Tortillinas,Tía Rosa,765,g,765 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/043/0421/front_es.7.200.jpg,off,2026-04-02
 7501030430919,Bollos artesano,Bimbo,640,g,640g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/043/0919/front_es.16.200.jpg,off,2026-06-05
@@ -10051,7 +10074,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501030459927,Enchilados,Golden Nuts,,,,Otros,https://images.openfoodfacts.org/images/products/750/103/045/9927/front_fr.3.200.jpg,off,2026-09-23
 7501030459934,Golden nuts Estilo japonés,,,,,Otros,https://images.openfoodfacts.org/images/products/750/103/045/9934/front_es.6.200.jpg,off,2026-10-05
 7501030459941,7501030459941,barcel,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/045/9941/front_es.17.200.jpg,off,2026-08-12
-7501030459958,Hot Nuts Original,Barcel,100,g,100g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/045/9958/front_es.9.200.jpg,off,2026-03-24
+7501030459958,Hot Nuts Original,Barcel,100,g,100g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/045/9958/front_es.9.200.jpg,off,2026-12-22
 7501030460213,Latte Creme,Marinela,200,g,200 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/046/0213/front_es.5.200.jpg,off,2026-04-02
 7501030460572,Mini Pinguinos 8 Pack,Marinela,240,g,240 g,Panadería,https://images.openfoodfacts.org/images/products/750/103/046/0572/front_es.4.200.jpg,off,2026-04-02
 7501030460626,Mini choco roles,Marinela,240,g,240 g,Panadería,https://images.openfoodfacts.org/images/products/750/103/046/0626/front_es.10.200.jpg,off,2026-03-20
@@ -10106,7 +10129,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501030474715,barritas,marinela,,,,Panadería,,off,2025-08-04
 7501030474722,Barritas fresa,Marinela,55,g,55 g,Dulces,https://images.openfoodfacts.org/images/products/750/103/047/4722/front_es.6.200.jpg,off,2026-03-27
 7501030474739,Tostadas,Milpa Real,324,g,324g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/047/4739/front_es.33.200.jpg,off,2026-07-03
-7501030475132,Leches gansito,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/103/047/5132/front_en.3.200.jpg,off,2025-10-23
+7501030475132,Leches gansito,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/103/047/5132/front_en.3.200.jpg,off,2026-12-26
 7501030475224,Mini Cocorroles Marinela,Marinela,30,g,30 g,Dulces,https://images.openfoodfacts.org/images/products/750/103/047/5224/front_es.6.200.jpg,off,2026-04-02
 7501030475484,Cuernitos Rebanados Tía Rosa,Bimbo,200,g,200 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/103/047/5484/front_es.31.200.jpg,off,2026-04-02
 7501030475514,Mantecadas con nuez,Bimbo,184.5,g,"184,5g",Panadería,https://images.openfoodfacts.org/images/products/750/103/047/5514/front_es.11.200.jpg,off,2026-10-28
@@ -10181,7 +10204,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501031311606,Pepsi 2,PepsiCo,2,l,2 l,Bebidas,https://images.openfoodfacts.org/images/products/750/103/131/1606/front_es.6.200.jpg,off,2026-04-02
 7501031311620,Pepsi500,Pepsi,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/103/131/1620/front_es.4.200.jpg,off,2026-04-02
 7501031311682,Pepsi 1.5,Pepsi,1.5,l,1.5 L,Bebidas,https://images.openfoodfacts.org/images/products/750/103/131/1682/front_es.26.200.jpg,off,2026-07-09
-7501031312306,No se,Pepsi light,,,,Otros,https://images.openfoodfacts.org/images/products/750/103/131/2306/front_en.3.200.jpg,off,2024-02-26
+7501031312306,No se,Pepsi light,,,,Otros,https://images.openfoodfacts.org/images/products/750/103/131/2306/front_en.3.200.jpg,off,2026-12-23
 7501031312405,Pepsi,Pepsi-cola,2,l,2 l,Bebidas,https://images.openfoodfacts.org/images/products/750/103/131/2405/front_es.9.200.jpg,off,2026-04-02
 7501031312559,Pepsi light,Pepsi,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/103/131/2559/front_es.3.200.jpg,off,2026-03-27
 7501031312771,Pepsi light,Pepsi,2.5,l,"2,5 l",Bebidas,,off,2026-04-02
@@ -10465,6 +10488,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501035442627,Galletas de avena light,Taifeld’s,220,g,220g,Panadería,https://images.openfoodfacts.org/images/products/750/103/544/2627/front_es.3.200.jpg,off,2026-04-02
 7501035904071,Rosita,Vel,,,,Otros,https://images.openfoodfacts.org/images/products/750/103/590/4071/front_es.5.200.jpg,off,2025-02-13
 7501035905344,Fabuloso Fresca Lavanda,Fabuloso,2,l,2L,Limpieza,https://images.openfoodfacts.org/images/products/750/103/590/5344/front_es.3.200.jpg,off,2025-02-13
+7501035906341,Palmolive,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/103/590/6341/front_es.3.200.jpg,obf,2026-12-27
 7501035906464,Fabuloso verde 500ml,,,,,Limpieza,https://images.openfoodfacts.org/images/products/750/103/590/6464/front_en.3.200.jpg,off,2026-04-03
 7501035907508,Speed stick fresh 60g,speed stick,,,,Otros,https://images.openfoodfacts.org/images/products/750/103/590/7508/front_en.4.200.jpg,off,2025-06-12
 7501035907577,Classic,Colgate,50,g,50g,Higiene personal,https://images.openbeautyfacts.org/images/products/750/103/590/7577/front_es.3.200.jpg,obf,2026-01-22
@@ -10693,7 +10717,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501040070631,Olé,,,,,Otros,,off,2026-04-02
 7501040070662,Olé Cero,Olé,,,,Otros,,off,2026-04-02
 7501040070761,Bebida sabor café,Sigma,,,,Bebidas,,off,2026-08-15
-7501040072277,Snax,FUD,,,,Otros,https://images.openfoodfacts.org/images/products/750/104/007/2277/front_es.3.200.jpg,off,2026-08-07
+7501040072277,Snax,FUD,,,,Otros,https://images.openfoodfacts.org/images/products/750/104/007/2277/front_es.3.200.jpg,off,2026-12-27
 7501040072291,Rollitos,FUD,,,,Otros,https://images.openfoodfacts.org/images/products/750/104/007/2291/front_es.5.200.jpg,off,2026-07-28
 7501040072345,Rollitos de pechuga y mozzarella,Fud Snax,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/104/007/2345/front_es.6.200.jpg,off,2026-11-29
 7501040072352,Chips De Carne Seca,Sigma,,,,Carnes y embutidos,,off,2026-04-02
@@ -10914,6 +10938,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501040096228,Griego Max Protein,Yoplait,,,,Lácteos,,off,2026-11-18
 7501040096242,Yoplait Griego,Yoplait,,,,Lácteos,,off,2026-11-23
 7501040096372,Petit suisse griego mango,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/6372/front_es.3.200.jpg,off,2026-11-12
+7501040096389,Yogurt griego sabor mango sin azúcar añadida,Yoplait,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/6389/front_en.3.200.jpg,off,2026-12-22
 7501040096402,Yoghurt Griego Fresa,Yoplait,,,,Lácteos,,off,2026-10-08
 7501040097027,Flan Casero Yoplait,Yoplait,220,g,220 g,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/7027/front_es.16.200.jpg,off,2026-04-02
 7501040097140,Yoplait Kéfir Frutos Rojos,Yoplait,,,,Lácteos,,off,2026-10-29
@@ -10932,7 +10957,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501040098062,Yogurt con granola natural,Yoplait,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/8062/front_es.3.200.jpg,off,2026-03-12
 7501040098109,Griego Sabor Natural,yoplait,120,g,120 g,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/8109/front_es.21.200.jpg,off,2026-07-02
 7501040098116,Griego Fresa,Yoplait,120,g,120g,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/8116/front_es.11.200.jpg,off,2026-09-29
-7501040098123,Yogurt griego moras,Yoplait,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/8123/front_en.5.200.jpg,off,2026-04-02
+7501040098123,Yogurt griego moras,Yoplait,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/8123/front_en.5.200.jpg,off,2026-12-23
 7501040098130,Yogurt griego,Yoplait,,,,Lácteos,,off,2026-03-12
 7501040098284,Yoghurt con fresa-durazno,Yoplait,,,,Lácteos,,off,2026-03-12
 7501040098291,Yogurt con fruta natural tropical,Yoplait,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/104/009/8291/front_fr.3.200.jpg,off,2026-04-02
@@ -11511,7 +11536,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501054910077,mission estilo casero,Mission,500,g,500 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/105/491/0077/front_es.37.200.jpg,off,2026-12-08
 7501054910084,Tortillas de Harina,Mission,250,g,"250 g, 10 pz",Abarrotes,https://images.openfoodfacts.org/images/products/750/105/491/0084/front_es.22.200.jpg,off,2026-09-29
 7501054910237,misión tortilla,Mission Foods Mexico S. de R.l. de C.v,,,,Panadería,https://images.openfoodfacts.org/images/products/750/105/491/0237/front_es.3.200.jpg,off,2026-09-20
-7501054910268,12 Tortillas de Harina,Del Barrio,504,g,504 g,Panadería,https://images.openfoodfacts.org/images/products/750/105/491/0268/front_es.23.200.jpg,off,2026-04-02
+7501054910268,12 Tortillas de Harina,Del Barrio,504,g,504 g,Panadería,https://images.openfoodfacts.org/images/products/750/105/491/0268/front_es.23.200.jpg,off,2026-12-21
 7501054910442,Misión panonas italiana deli,Mission,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/491/0442/front_en.6.200.jpg,off,2026-10-22
 7501054910770,Chia-quinoa tortillas de harina integral,Mission,250,g,250 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/105/491/0770/front_fr.15.200.jpg,off,2026-04-02
 7501054910794,Tortillas De Harina Carb Balance,Mission Carb Balance,,,,Panadería,https://images.openfoodfacts.org/images/products/750/105/491/0794/front_es.11.200.jpg,off,2026-04-02
@@ -11545,7 +11570,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501055303786,Fresca Toronja,Coca-Cola,600,ml,600 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/530/3786/front_es.49.200.jpg,off,2026-05-30
 7501055303878,Fanta,Coca Cola,2,l,2 l,Bebidas,https://images.openfoodfacts.org/images/products/750/105/530/3878/front_es.30.200.jpg,off,2026-08-10
 7501055303885,Fresca,Coca cola,2,l,2 l,Bebidas,https://images.openfoodfacts.org/images/products/750/105/530/3885/front_es.5.200.jpg,off,2026-04-02
-7501055304653,Delaware punch,Delaware Punch,600,ml,600 ml,Otros,https://images.openfoodfacts.org/images/products/750/105/530/4653/front_en.3.200.jpg,off,2026-03-28
+7501055304653,Delaware punch,Delaware Punch,600,ml,600 ml,Otros,https://images.openfoodfacts.org/images/products/750/105/530/4653/front_en.3.200.jpg,off,2026-12-21
 7501055304691,Delaware Punch,Coca cola,2,l,2 litros,Otros,https://images.openfoodfacts.org/images/products/750/105/530/4691/front_en.5.200.jpg,off,2026-04-02
 7501055304721,Agua Ciel,Ciel,1.5,l,1.5 L,Bebidas,https://images.openfoodfacts.org/images/products/750/105/530/4721/front_es.6.200.jpg,off,2026-04-02
 7501055304745,Coca cola,Coca-cola,3,l,3L,Bebidas,https://images.openfoodfacts.org/images/products/750/105/530/4745/front_es.28.200.jpg,off,2026-08-10
@@ -11592,6 +11617,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501055314119,Joya,coca,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/531/4119/front_es.3.200.jpg,off,2025-10-23
 7501055314133,Joya de Manzana,Joya,600,ml,600 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/531/4133/front_es.4.200.jpg,off,2026-04-02
 7501055314157,Joya sabor manzana,Joya,2,l,2 l,Bebidas,https://images.openfoodfacts.org/images/products/750/105/531/4157/front_es.5.200.jpg,off,2022-02-10
+7501055314218,Refresco Sabor Manzana,Joya,,,,Bebidas,,off,2026-12-22
 7501055314249,Joya,,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/531/4249/front_en.3.200.jpg,off,2022-05-10
 7501055316946,Joya Manzana,,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/531/6946/front_en.10.200.jpg,off,2023-06-22
 7501055317462,Fanta,Fanta,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/531/7462/front_en.3.200.jpg,off,2026-04-02
@@ -11603,7 +11629,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501055320158,Fresca sin azúcar,Coca cola,2,l,2 L,Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/0158/front_es.3.200.jpg,off,2025-09-17
 7501055320646,coca cola sin azúcar,Coca cola,,,,Bebidas,,off,2025-04-01
 7501055320660,Coca cola no sugar,Coca-Cola,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/0660/front_es.9.200.jpg,off,2026-03-27
-7501055320684,Coca Cola sin azúcar,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/0684/front_fr.3.200.jpg,off,2026-02-01
+7501055320684,Coca Cola sin azúcar,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/0684/front_fr.3.200.jpg,off,2026-12-25
 7501055320899,agua ciel 6pack,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/0899/front_es.3.200.jpg,off,2026-12-06
 7501055321919,sifón ciel,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/1919/front_es.7.200.jpg,off,2025-03-02
 7501055326785,Coca-Cola sin azúcar,Coca-Cola,1.25,l,"1,25 L",Bebidas,https://images.openfoodfacts.org/images/products/750/105/532/6785/front_es.4.200.jpg,off,2026-04-02
@@ -11655,11 +11681,11 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501055336630,Escuis manzana 3L,,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/533/6630/front_en.3.200.jpg,off,2026-03-10
 7501055337033,Ciel,Ciel agua pura,,,,Bebidas,,off,2026-01-10
 7501055337385,Del valle frut,,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/533/7385/front_en.3.200.jpg,off,2022-08-22
-7501055339082,Coca Chuby Light,Coca cola,355,ml,355 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/533/9082/front_es.3.200.jpg,off,2026-04-02
+7501055339082,Coca Chuby Light,Coca-Cola,355,ml,355 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/533/9082/front_es.3.200.jpg,off,2026-12-27
 7501055339976,Sidral Mundet,Coca cola,355,ml,355 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/533/9976/front_es.13.200.jpg,off,2022-02-11
 7501055339983,Sidral Mundet,Coca Cola,600,ml,600 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/533/9983/front_es.22.200.jpg,off,2026-03-22
 7501055340002,Mundet,Coca-Cola,2,l,2 lts,Abarrotes,https://images.openfoodfacts.org/images/products/750/105/534/0002/front_es.3.200.jpg,off,2026-08-08
-7501055340057,refresco de manzana sin azúcar,mundet,,,,Bebidas,,off,2025-03-19
+7501055340057,refresco de manzana sin azúcar,mundet,,,,Bebidas,,off,2026-12-24
 7501055340088,Coca-Cola sin azucar,Coca-Cola,500,ml,500 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/534/0088/front_es.3.200.jpg,off,2026-03-27
 7501055340422,Sidral Mundet,Coca-Cola,3,l,3 l,Bebidas,https://images.openfoodfacts.org/images/products/750/105/534/0422/front_es.8.200.jpg,off,2026-03-27
 7501055341344,Coca-Cola,Coca-Cola,355,ml,355 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/534/1344/front_es.31.200.jpg,off,2026-04-02
@@ -11723,6 +11749,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501055356720,Néctar de piña,del Valle coca-cola,1,l,1 lt,Bebidas,https://images.openfoodfacts.org/images/products/750/105/535/6720/front_es.20.200.jpg,off,2026-04-02
 7501055356737,Del Valle Nectar Clarificado de Manzana,del Valle,946,ml,946 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/535/6737/front_es.7.200.jpg,off,2026-04-02
 7501055356751,Del Valle Nectar de Durazno,Coca-Cola Company,946,ml,946 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/535/6751/front_es.16.200.jpg,off,2026-04-02
+7501055356799,Jugo de Naranja,Del Valle,,,,Bebidas,,off,2026-12-22
 7501055356898,Mango,del valle,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/105/535/6898/front_es.6.200.jpg,off,2026-04-02
 7501055356911,Jugo botellin manzana del valle,Coca-Cola,237,ml,237 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/535/6911/front_es.24.200.jpg,off,2026-04-02
 7501055356928,Del Valle Nectar de Durazno,Coca Cola,237,ml,237 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/105/535/6928/front_es.4.200.jpg,off,2023-09-01
@@ -12123,10 +12150,11 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501055919390,Crema,alpura,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/105/591/9390/front_en.4.200.jpg,off,2026-12-01
 7501055919406,Crema deslactosada Alpura,Alpura,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/105/591/9406/front_es.4.200.jpg,off,2026-12-06
 7501055919413,Crema,alpura,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/105/591/9413/front_en.3.200.jpg,off,2026-08-04
-7501055919529,"Leche descremada deslactosada ultrafiltrada ultrapasteurizada, adicionada con vitaminas A y D, baja en grasa",alpura,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/105/591/9529/front_en.3.200.jpg,off,2026-11-20
+7501055919529,"Leche descremada deslactosada ultrafiltrada ultrapasteurizada, adicionada con vitaminas A y D, baja en grasa",alpura,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/105/591/9529/front_en.3.200.jpg,off,2026-12-25
 7501055919581,Vaquitas Sabor Vainilla,Alpura,,,,Abarrotes,,off,2026-11-22
 7501055919871,"Leche LIGERA De Vaca Descremada Pasteurizada, Reducida en Grasa",Alpura,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/105/591/9871/front_en.3.200.jpg,off,2026-10-05
 7501056008215,Clorets 36.4 g,,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/600/8215/front_en.5.200.jpg,off,2026-06-22
+7501056215224,Galletas De Avena,Arándano,,,,Panadería,,off,2026-12-25
 7501056281021,galletas de avena con nuez,natural,45,,45,Panadería,https://images.openfoodfacts.org/images/products/750/105/628/1021/front_es.5.200.jpg,off,2026-07-26
 7501056281038,sr nat,,,,,Otros,https://images.openfoodfacts.org/images/products/750/105/628/1038/front_es.3.200.jpg,off,2026-06-28
 7501056282011,Barra de granola con arándano,,,,,Abarrotes,,off,2026-04-02
@@ -12812,7 +12840,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501064001406,saboriznte natural de vanilla,,,,,Otros,https://images.openfoodfacts.org/images/products/750/106/400/1406/front_fr.3.200.jpg,off,2026-03-26
 7501064001505,Saborizante Natural De Vainilla,Posa,1,l,1 l,Abarrotes,https://images.openfoodfacts.org/images/products/750/106/400/1505/front_en.4.200.jpg,off,2026-04-02
 7501064103100,Coronita,Corona,210,,210,Bebidas,,off,2026-04-02
-7501064107153,Corona Light,Cerveceria Modelo S. de R.l. de C.v.,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/106/410/7153/front_es.6.200.jpg,off,2026-09-02
+7501064107153,Corona Light,Corona,355,ml,355 Ml,Bebidas,https://images.openfoodfacts.org/images/products/750/106/410/7153/front_es.6.200.jpg,off,2026-12-26
 7501064108242,Modelo especial - Modelo,,,,,Otros,,off,2026-04-02
 7501064173400,Cerveza negra,Leon,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/106/417/3400/front_fr.4.200.jpg,off,2020-02-26
 7501064191091,24 de cuartito coronita,,,,,Otros,https://images.openfoodfacts.org/images/products/750/106/419/1091/front_es.3.200.jpg,off,2026-08-02
@@ -12988,6 +13016,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501071302749,Arroz con tomate precocido Verde Valle,Verde Valle,235,g,235 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/130/2749/front_es.8.200.jpg,off,2026-04-02
 7501071303029,Arroz a la jardinera precocido Verde Valle,Verde Valle,240,g,240 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/130/3029/front_es.7.200.jpg,off,2026-04-02
 7501071303319,Arroz Verde Valle,Verde Valle,900,g,900 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/130/3319/front_es.7.200.jpg,off,2026-04-02
+7501071303456,frijoles Bajos En Grasa,Verde Valle,,,,Abarrotes,,off,2026-12-24
 7501071303579,Arroz,verde valle,2.5,kg,2.5kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/130/3579/front_es.3.200.jpg,off,2025-12-12
 7501071303586,Frijol negro,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/130/3586/front_es.3.200.jpg,off,2026-11-22
 7501071303630,Frijol negro,Verde valle,2,kg,2 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/130/3630/front_es.5.200.jpg,off,2026-03-10
@@ -13247,11 +13276,11 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501079019526,Pasta para sopa codo rayado,Tía Cata,200,g,200 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/901/9526/front_es.4.200.jpg,off,2026-04-02
 7501079019564,Fettucine con espinacas,Italpasta,500,g,500 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/901/9564/front_fr.4.200.jpg,off,2026-04-02
 7501079220373,Anatina,gisa,125,,125,Otros,https://images.openfoodfacts.org/images/products/750/107/922/0373/front_es.3.200.jpg,off,2025-08-15
-7501079221073,Marias,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/107/922/1073/front_en.8.200.jpg,off,2026-04-02
+7501079221073,Marias,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/107/922/1073/front_en.8.200.jpg,off,2026-12-22
 7501079221110,Animalitos,gisa,1,kg,1kg,Botanas,https://images.openfoodfacts.org/images/products/750/107/922/1110/front_de.4.200.jpg,off,2025-03-21
 7501079221127,Animalitos gisa,,,,,Otros,https://images.openfoodfacts.org/images/products/750/107/922/1127/front_en.3.200.jpg,off,2026-02-05
 7501079221264,galletas,maría,270,g,270g,Panadería,,off,2024-07-13
-7501079221837,7501079221837,,,,,Otros,https://images.openfoodfacts.org/images/products/750/107/922/1837/front_es.5.200.jpg,off,2026-05-04
+7501079221837,7501079221837,,,,,Otros,https://images.openfoodfacts.org/images/products/750/107/922/1837/front_es.5.200.jpg,off,2026-12-22
 7501079222513,Ovaladas,Gisa,1,kg,1kg,Panadería,https://images.openfoodfacts.org/images/products/750/107/922/2513/front_es.3.200.jpg,off,2026-05-15
 7501079300822,arroz San blas,San Blas,1,kg,1kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/930/0822/front_es.7.200.jpg,off,2026-04-02
 7501079301508,Arroz integral,Italriso,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/107/930/1508/front_es.21.200.jpg,off,2026-04-02
@@ -13639,7 +13668,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501111100724,Arroz prima 500g,Prima,500,g,500g,Abarrotes,,off,2024-10-22
 7501111100748,Arroz prima 900g,Prima,900,g,900g,Abarrotes,,off,2024-10-22
 7501111105033,Arroz Grueso Super extra SOS,SOS,1,kg,1kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/110/5033/front_es.32.200.jpg,off,2026-03-25
-7501111105064,Arroz Precocido SOS. Súper Extra,SOS,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/110/5064/front_es.4.200.jpg,off,2026-05-11
+7501111105064,Arroz Precocido SOS. Súper Extra,SOS,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/110/5064/front_es.4.200.jpg,off,2026-12-22
 7501111105095,Arroz Integral,SOS,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/110/5095/front_es.10.200.jpg,off,2026-03-26
 7501111105101,Arroz Para Sushi,SOS,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/110/5101/front_es.3.200.jpg,off,2026-04-02
 7501111105118,Arroz Salvaje,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/110/5118/front_fr.3.200.jpg,off,2026-12-06
@@ -13657,7 +13686,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501116101344,Lemonella Crema de Limón,Lady Catherine's,,,,Lácteos,,off,2026-11-26
 7501118341106,Sal sol grano fino 500g,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/834/1106/front_en.3.200.jpg,off,2025-05-22
 7501118342103,sal sol,kmd,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/834/2103/front_es.4.200.jpg,off,2022-02-10
-7501118392108,Sal gruesa,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/839/2108/front_en.5.200.jpg,off,2025-12-14
+7501118392108,Sal gruesa,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/111/839/2108/front_en.5.200.jpg,off,2026-12-24
 75011192,Cookies 'n' Creme,Hershey's,43,g,43 g,Dulces,https://images.openfoodfacts.org/images/products/75011192/front_es.20.200.jpg,off,2026-03-20
 7501119500069,Microbicid microdyn,,,,,Otros,https://images.openfoodfacts.org/images/products/750/111/950/0069/front_en.3.200.jpg,off,2023-02-01
 7501119500076,Microdyn,,,,,Otros,https://images.openfoodfacts.org/images/products/750/111/950/0076/front_en.3.200.jpg,off,2022-06-03
@@ -13785,7 +13814,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501147514502,Jamón de pavo - Kir - Kir,KIR,450,g,450gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/751/4502/front_en.4.200.jpg,off,2026-04-02
 7501147515035,Kir Salchicha para asar,Kir,800,g,800 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/751/5035/front_es.8.200.jpg,off,2026-04-02
 7501147515073,Salchicha para asar sabor tocino,Kir,800,g,800gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/751/5073/front_en.3.200.jpg,off,2026-04-02
-7501147519248,chorizo taquero,KIR,200,g,200gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/751/9248/front_es.3.200.jpg,off,2026-01-07
+7501147519248,chorizo taquero,KIR,200,g,200gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/751/9248/front_es.3.200.jpg,off,2026-12-21
 7501147520862,Jamon fud de pavo y cerdo americano,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/752/0862/front_en.3.200.jpg,off,2026-01-07
 7501147521982,jamón cocido redondo,KIR,1,kg,1kg,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/114/752/1982/front_es.3.200.jpg,off,2026-01-07
 7501147522118,7501147522118,KIR,800,g,800gr,Otros,https://images.openfoodfacts.org/images/products/750/114/752/2118/front_es.3.200.jpg,off,2026-01-07
@@ -14485,7 +14514,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501340700023,Salsa Picante,San Luis,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/134/070/0023/front_es.16.200.jpg,off,2026-03-27
 7501340700030,Salsa Picante San Luis,detersol s. a. de c. v,210,,210,Abarrotes,https://images.openfoodfacts.org/images/products/750/134/070/0030/front_es.4.200.jpg,off,2022-02-10
 7501345600021,Biblos,,,,,Otros,https://images.openfoodfacts.org/images/products/750/134/560/0021/front_fr.3.200.jpg,off,2026-04-02
-7501345600076,Humus Tahine,Biblos,,,,Otros,,off,2026-04-02
+7501345600076,Humus Tahine,Biblos,,,,Abarrotes,,off,2026-12-24
 7501345744442,Dragonzitos,,,,,Otros,https://images.openfoodfacts.org/images/products/750/134/574/4442/front_en.3.200.jpg,off,2023-12-12
 7501345801022,Machaca,Kikapu,,,,Otros,,off,2026-09-29
 7501346811198,rice raw pulp,CQK,,,,Abarrotes,,off,2024-10-11
@@ -15389,7 +15418,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501689001843,Salchicha De Pavo,Capistrano,438,g,438gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/168/900/1843/front_de.4.200.jpg,off,2026-04-02
 7501689002208,salchicha para asar,Capistrano,800,g,800gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/168/900/2208/front_es.3.200.jpg,off,2026-01-07
 7501689002215,salchicha para asar Master queso,Capistrano,800,g,800gr,Lácteos,https://images.openfoodfacts.org/images/products/750/168/900/2215/front_es.3.200.jpg,off,2026-01-07
-7501689002222,salchicha para asar Master tocino,Capistrano,800,g,800gr,Carnes y embutidos,,off,2026-07-27
+7501689002222,salchicha para asar Master tocino,Capistrano,800,g,800gr,Carnes y embutidos,,off,2026-12-24
 7501689020943,Jamon de pierna tipo York,Campos trabó,250,g,250g,Bebidas,,off,2021-07-11
 7501689020950,Pechuga de Pavo Natural,Capistrano Selección,,,,Carnes y embutidos,,off,2026-12-08
 7501689021001,Capistrano Vida Deli,Capistrano,250,g,250 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/168/902/1001/front_es.8.200.jpg,off,2026-04-02
@@ -15433,6 +15462,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501720518811,Béarnaise,Rustica,,,,Abarrotes,,off,2026-12-07
 7501720800275,Salchipollo,,,,,Otros,,off,2026-04-02
 7501720800497,Milanesa de Pollo,Alco,,,,Carnes y embutidos,,off,2026-04-02
+7501720800572,Milanesa De Pollo,Alco,,,,Carnes y embutidos,,off,2026-12-21
 7501720800602,Fajitas De Pollo,Alco,,,,Carnes y embutidos,,off,2026-04-02
 7501720800787,Fajitas de pollo,,,,,Carnes y embutidos,,off,2026-04-02
 7501720801302,Milanesa pechuga De Pollo,Alco,,,,Carnes y embutidos,,off,2026-04-02
@@ -15887,6 +15917,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7501791655705,"Mayonesa con jugo de limón, Aurrera",Aurrera,1.73,kg,1.73 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/179/165/5705/front_es.7.200.jpg,off,2026-04-02
 7501791655996,Trocitos de soya sabor tocino Great Value,Great Value,80,g,80 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/179/165/5996/front_es.7.200.jpg,off,2026-04-02
 7501791656078,Conos de galleta,Great Value,125,g,125 g,Panadería,https://images.openfoodfacts.org/images/products/750/179/165/6078/front_es.17.200.jpg,off,2026-09-30
+7501791656085,canastas de galleta,Great Value,,,,Panadería,,off,2026-12-21
 7501791656146,"Alcachofas en trozo, Extra Especial",Extra Especial,400,g,400 g,Congelados,https://images.openfoodfacts.org/images/products/750/179/165/6146/front_es.5.200.jpg,off,2026-04-02
 7501791656177,"Vegetales y camarones al grill, Extra Special",Extra Special,400,g,400 gr,Congelados,https://images.openfoodfacts.org/images/products/750/179/165/6177/front_es.9.200.jpg,off,2026-04-02
 7501791656207,Harina de maíz nixtamalizado,Aurrera,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/179/165/6207/front_es.9.200.jpg,off,2026-04-02
@@ -16343,7 +16374,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502011024004,Salmón ahumado en Escocia precortado,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/201/102/4004/front_es.3.200.jpg,off,2026-12-11
 7502011050119,salmón ahumado,Nordlys,,,,Otros,https://images.openfoodfacts.org/images/products/750/201/105/0119/front_en.3.200.jpg,off,2026-08-19
 7502011463346,Colorante Artificial para Alimentos Café Caramelo,Saborex,100,g,100g,Dulces,https://images.openfoodfacts.org/images/products/750/201/146/3346/front_es.3.200.jpg,off,2026-07-05
-7502011675275,Paleta Malvavisco Cubierta De Chocolate Amargo,Costanzo,,,,Dulces,,off,2025-01-31
+7502011675275,Paleta Malvavisco Cubierta De Chocolate Amargo,Costanzo,,,,Dulces,https://images.openfoodfacts.org/images/products/750/201/167/5275/front_es.4.200.jpg,off,2026-12-22
 7502011675282,Paleta Tolteca,Costanzo,,,,Dulces,,off,2025-02-09
 7502011675299,Duquesa,Costanzo,,,,Otros,https://images.openfoodfacts.org/images/products/750/201/167/5299/front_en.3.200.jpg,off,2026-04-02
 7502011675305,Princesa Sabor Fresa,,,,,Otros,https://images.openfoodfacts.org/images/products/750/201/167/5305/front_en.3.200.jpg,off,2023-12-13
@@ -16537,7 +16568,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502219833491,Arroz Orgánico,Aires de campo,1,kg,1 kg,Abarrotes,,off,2026-04-02
 7502219833507,Organic brown rice,Aires de Campo,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/221/983/3507/front_es.20.200.jpg,off,2026-03-27
 7502219835204,Caldo Orgánico de Pollo,Aires de Campo,,,,Carnes y embutidos,,off,2026-09-30
-7502219835228,Aceite de Aguacate Organico Extra Virgen,Aires de Campo,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/221/983/5228/front_es.3.200.jpg,off,2026-12-11
+7502219835228,Aceite de Aguacate Organico Extra Virgen,Aires de Campo,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/221/983/5228/front_es.3.200.jpg,off,2026-12-23
 7502219835297,Floretes de coliflor orgánica,Aires de campo,,,,Otros,,off,2026-04-02
 7502219835341,Hamburguesas De Pollo Empanizadas,Gallinita Libre,,,,Carnes y embutidos,,off,2026-04-02
 7502219835501,Molida De Pollo,Aires De Campo,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/221/983/5501/front_es.3.200.jpg,off,2026-05-28
@@ -16603,7 +16634,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502223773189,Salsa Soya Con Chile,Blue Dragon,190,ml,190 ML,Abarrotes,https://images.openfoodfacts.org/images/products/750/222/377/3189/front_es.8.200.jpg,off,2026-04-02
 7502223773257,Fideos Pho Blue Dragon,Blue Dragon,,,,Abarrotes,,off,2026-03-17
 7502223773264,Ramen noodles,Blue Dragon,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/222/377/3264/front_fr.3.200.jpg,off,2023-02-24
-7502223773363,Fideos Integrales,Blue Dragon,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/222/377/3363/front_es.7.200.jpg,off,2026-04-02
+7502223773363,Fideos Integrales,Blue Dragon,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/222/377/3363/front_es.7.200.jpg,off,2026-12-24
 7502223773462,Ramen BBQ Coreana,Blue Dragon,,,,Otros,,off,2026-06-26
 7502223773486,Sweet and Salty Ramen,Blue Dragon,,,,Otros,,off,2026-11-04
 7502223774018,Inca,,500,g,500 g,Otros,https://images.openfoodfacts.org/images/products/750/222/377/4018/front_en.3.200.jpg,off,2025-12-09
@@ -16781,7 +16812,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502230942028,Bonobon,,225,g,225 g,Otros,https://images.openfoodfacts.org/images/products/750/223/094/2028/front_es.3.200.jpg,off,2025-10-25
 7502230942066,BoBom,,,,,Otros,https://images.openfoodfacts.org/images/products/750/223/094/2066/front_es.3.200.jpg,off,2025-08-30
 7502230942356,bon o bon,Arcor,450,g,450 g,Dulces,https://images.openfoodfacts.org/images/products/750/223/094/2356/front_fr.3.200.jpg,off,2026-03-26
-7502230942363,bon bon,bon o bon,,,,Otros,https://images.openfoodfacts.org/images/products/750/223/094/2363/front_en.3.200.jpg,off,2026-01-07
+7502230942363,bon bon,Bon o Bon,,,,Otros,https://images.openfoodfacts.org/images/products/750/223/094/2363/front_en.3.200.jpg,off,2026-12-24
 7502230942813,Bonobon,,,,,Otros,https://images.openfoodfacts.org/images/products/750/223/094/2813/front_es.3.200.jpg,off,2025-10-15
 7502230944343,Sapito chispas de colores,,,,,Otros,https://images.openfoodfacts.org/images/products/750/223/094/4343/front_fr.3.200.jpg,off,2026-04-23
 7502230944466,Candies,Bon o bon,,,,Dulces,https://images.openfoodfacts.org/images/products/750/223/094/4466/front_en.8.200.jpg,off,2026-04-15
@@ -17174,7 +17205,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502252485596,Bebida vegetal Nature's Heart sabor coco sin azúcar 946 ml,Nature’s Heart,946,ml,946 ml,Lácteos,https://images.openfoodfacts.org/images/products/750/225/248/5596/front_es.5.200.jpg,off,2026-04-02
 7502252485879,Natures heart,,,,,Otros,,off,2021-09-25
 7502252486029,Natures heart almendra café,Natures heart,,,,Botanas,https://images.openfoodfacts.org/images/products/750/225/248/6029/front_en.3.200.jpg,off,2026-04-02
-7502252486319,Keto Almendra,Nature’s Heart,946,ml,946 ml,Lácteos,https://images.openfoodfacts.org/images/products/750/225/248/6319/front_es.14.200.jpg,off,2026-04-02
+7502252486319,Keto Almendra,Nature’s Heart,946,ml,946 ml,Lácteos,https://images.openfoodfacts.org/images/products/750/225/248/6319/front_es.14.200.jpg,off,2026-12-25
 7502252486647,Origen 109% Plant Based,Nature’s Heart,,,,Otros,,off,2026-04-02
 7502252486913,limón y sal,nature,50,g,50g,Abarrotes,https://images.openfoodfacts.org/images/products/750/225/248/6913/front_es.6.200.jpg,off,2026-06-10
 7502252486920,"Cacahuates, Haba Y Maiz",Nature’s Heart,,,,Botanas,,off,2026-04-02
@@ -17634,7 +17665,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502271153254,Almendras con sal,bitz,,,,Botanas,https://images.openfoodfacts.org/images/products/750/227/115/3254/front_es.3.200.jpg,off,2026-03-28
 7502271153292,Frijol negro la posada,,900,g,900g,Abarrotes,https://images.openfoodfacts.org/images/products/750/227/115/3292/front_es.3.200.jpg,off,2025-03-01
 7502271153506,Cacahuette,,,,,Otros,https://images.openfoodfacts.org/images/products/750/227/115/3506/front_fr.3.200.jpg,off,2026-04-02
-7502271153605,leche,nutralat forte,1.5,l,1.5 L,Abarrotes,https://images.openfoodfacts.org/images/products/750/227/115/3605/front_es.7.200.jpg,off,2026-12-13
+7502271153605,leche,nutralat forte,1.5,l,1.5 L,Abarrotes,https://images.openfoodfacts.org/images/products/750/227/115/3605/front_es.7.200.jpg,off,2026-12-21
 7502271153629,gelatina tricolor,delixia,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/227/115/3629/front_es.7.200.jpg,off,2026-05-13
 7502271153674,VITAWA alcalina,Vitawa,,,,Otros,https://images.openfoodfacts.org/images/products/750/227/115/3674/front_es.6.200.jpg,off,2026-04-02
 7502271153902,Cacahuetes Bitz,,,,,Otros,https://images.openfoodfacts.org/images/products/750/227/115/3902/front_en.3.200.jpg,off,2025-05-13
@@ -17719,6 +17750,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7502271916187,Gomitas sandía,lucas,40,g,40g,Dulces,https://images.openfoodfacts.org/images/products/750/227/191/6187/front_es.6.200.jpg,off,2026-10-31
 7502271916217,Lucas Gomitas SANDÍA,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/227/191/6217/front_en.5.200.jpg,off,2026-04-02
 7502271916248,Semi-Bitter Chocolates With Special Jose Cuervo Tequila Filling,Turin,,,,Dulces,https://images.openfoodfacts.org/images/products/750/227/191/6248/front_en.3.200.jpg,off,2025-01-10
+7502271916255,chocolate con relleno de tequila reserva,Turín,180,g,180g,Bebidas,https://images.openfoodfacts.org/images/products/750/227/191/6255/front_es.3.200.jpg,off,2026-12-26
 7502271916279,Chocolates con leche con relleno de licor Baileys,Turin,,,,Lácteos,,off,2026-12-09
 7502271916293,Chocolate con Leche con un toque sabor a Avellana,Baileys,,,,Lácteos,,off,2026-08-05
 7502271916316,mars,Mars,,,,Otros,https://images.openfoodfacts.org/images/products/750/227/191/6316/front_es.3.200.jpg,off,2026-08-30
@@ -18036,7 +18068,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 75027513,Dove original,Dove,,,,Otros,https://images.openfoodfacts.org/images/products/75027513/front_en.6.200.jpg,off,2020-12-11
 75027537,dove invisible dry,Unilever,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/75027537/front_en.4.200.jpg,obf,2024-01-14
 75027964,Desodorante,Dove,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/75027964/front_en.6.200.jpg,obf,2026-08-08
-75027971,bon o bon,Bon o Bon,15,g,15 g (0.53 oz),Lácteos,https://images.openfoodfacts.org/images/products/75027971/front_es.30.200.jpg,off,2026-12-12
+75027971,bon o bon,Bon o Bon,15,g,15 g (0.53 oz),Lácteos,https://images.openfoodfacts.org/images/products/75027971/front_es.30.200.jpg,off,2026-12-22
 75027988,Bon o Bon chocolate,,,,,Dulces,https://images.openfoodfacts.org/images/products/75027988/front_es.4.200.jpg,off,2026-08-24
 75028510,Donuts,,,,,Panadería,https://images.openfoodfacts.org/images/products/75028510/front_fr.3.200.jpg,off,2026-12-06
 7502914130062,Ponque Ramo tradicional,Ramo,,,,Otros,https://images.openfoodfacts.org/images/products/750/291/413/0062/front_en.3.200.jpg,off,2026-04-02
@@ -18058,7 +18090,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503000082395,Limonada solem 600 ml,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/300/008/2395/front_es.3.200.jpg,off,2024-02-20
 7503000105124,Tortillería superior,,,,,Otros,https://images.openfoodfacts.org/images/products/750/300/010/5124/front_en.3.200.jpg,off,2022-03-13
 7503000105919,Tortilla Cachanilla,Cachanilla,,,,Panadería,,off,2026-04-02
-7503000105964,Tortillas De Harina De Trigo,Tortillería Superior,,,,Panadería,https://images.openfoodfacts.org/images/products/750/300/010/5964/front_es.3.200.jpg,off,2026-03-17
+7503000105964,Tortillas De Harina De Trigo,Tortillería Superior,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/010/5964/front_es.3.200.jpg,off,2026-12-24
 7503000111033,huevos,,,,,Lácteos,,off,2025-11-07
 7503000146011,Tarugo De Chile,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/014/6011/front_en.3.200.jpg,off,2023-10-05
 7503000208283,Pasta para pibil,Lol-tun,320,g,320g,Abarrotes,,off,2026-05-22
@@ -18091,6 +18123,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503000364033,Galletas integrales con avena y almendras,Soe,,,,Panadería,https://images.openfoodfacts.org/images/products/750/300/036/4033/front_es.3.200.jpg,off,2026-03-27
 7503000364057,Galletas de avena con coco,SOE,,,,Panadería,,off,2026-04-02
 7503000364514,Galletas de Avena con Manzana,SOE,260,g,260g,Panadería,https://images.openfoodfacts.org/images/products/750/300/036/4514/front_es.3.200.jpg,off,2026-04-02
+7503000395068,Tortillas de harina de trigo,Carmin,,,,Panadería,,off,2026-12-21
 7503000401127,Empanada De Cajeta,Sams,,,,Dulces,,off,2026-04-02
 7503000401134,Empanada De Piña,El Repulgo,,,,Otros,,off,2026-11-24
 7503000422429,ciprofloxacino,,,,,Otros,https://images.openfoodfacts.org/images/products/750/300/042/2429/front_es.3.200.jpg,off,2025-01-11
@@ -18143,6 +18176,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503000743852,Fritura de harina de trigo,Wipo,300,g,300 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/074/3852/front_es.14.200.jpg,off,2026-04-02
 7503000743869,Fritura de harina de trigo,Wipo,300,g,300 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/074/3869/front_es.14.200.jpg,off,2026-04-02
 7503000743876,Fritura de harina de trigo,Wipo,300,g,300 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/074/3876/front_es.8.200.jpg,off,2026-04-02
+7503000755527,Queso Chihuahua,Sierra Verde,,,,Lácteos,,off,2026-12-26
 7503000781106,Pure Mexican Vanilla Extract,Danncy,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/078/1106/front_en.19.200.jpg,off,2025-10-26
 7503000781137,Pure Mexican Vanilla Extract,Danncy,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/078/1137/front_en.5.200.jpg,off,2025-07-10
 7503000812138,Manzana,Xotzil,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/081/2138/front_es.3.200.jpg,off,2026-03-28
@@ -18159,6 +18193,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503001006505,Es mas que cafe,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/100/6505/front_en.3.200.jpg,off,2025-05-30
 7503001007106,Amifarin,dicloxacilina,,,,Otros,,off,2025-06-20
 7503001074146,Carne Seca de Res,El Chaparral,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/300/107/4146/front_es.3.200.jpg,off,2026-03-26
+7503001166131,Happy Papas aciditas,Meel,,,,Botanas,,off,2026-12-26
 7503001167008,Max O,talcomax,160,g,160g,Otros,,off,2022-02-10
 7503001189062,Miguelito el Original,,,,,Otros,https://images.openfoodfacts.org/images/products/750/300/118/9062/front_fr.14.200.jpg,off,2026-03-21
 7503001189352,Crema,vaca blanca,,,,Lácteos,,off,2025-06-17
@@ -18287,7 +18322,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503003006190,Queso De Leche De Cabra,Le Blanc,,,,Lácteos,,off,2026-04-02
 7503003006985,Queso De Cabra,Le blanc,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/300/300/6985/front_es.4.200.jpg,off,2026-04-02
 7503003006992,Queso De Cabra Con Ceniza Le Blanc,Le Blanc,,,,Lácteos,,off,2026-04-02
-7503003020103,Carne Seca,Del Rancho,,,,Carnes y embutidos,,off,2024-10-21
+7503003020103,Carne Seca,Del Rancho,,,,Abarrotes,,off,2026-12-24
 7503003025115,Galleta De Amaranto Con Avena,Tenoch,,,,Panadería,,off,2026-04-02
 7503003025368,Mini brownie,Only Light,,,,Panadería,https://images.openfoodfacts.org/images/products/750/300/302/5368/front_es.3.200.jpg,off,2025-11-01
 7503003026310,Chipotle Tofu,Mr. Tofu,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/302/6310/front_en.7.200.jpg,off,2025-05-27
@@ -18468,6 +18503,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503004904129,Hamburguesa Premium De Res,Rancho El 17,,,,Carnes y embutidos,,off,2026-09-20
 7503004904310,Machaca De Res,Rancho El 17,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/300/490/4310/front_es.3.200.jpg,off,2026-04-02
 7503004904327,"Carne de res, sal y ajo",Rancho El 17,,,,Carnes y embutidos,,off,2026-12-09
+7503004908691,Lote Caducidad Precio Máximo,,,,,Otros,https://images.openfoodfacts.org/images/products/750/300/490/8691/front_es.3.200.jpg,off,2026-12-22
 7503004911394,Taquitos de Pollo,Alamesa,720,g,720 g,Congelados,https://images.openfoodfacts.org/images/products/750/300/491/1394/front_es.8.200.jpg,off,2026-04-21
 7503004911400,Taquitos Res,Alamesa,720,g,720 g,Congelados,https://images.openfoodfacts.org/images/products/750/300/491/1400/front_es.7.200.jpg,off,2026-04-02
 7503004921232,Parral cotija cuna,,,,,Otros,https://images.openfoodfacts.org/images/products/750/300/492/1232/front_en.3.200.jpg,off,2025-05-30
@@ -18694,7 +18730,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503007498632,Salsa macha de ajo,Don Emilio,,,,Abarrotes,,off,2024-06-19
 7503007498700,Salsa macha de chile morita,Don Emilio,,,,Abarrotes,,off,2024-06-19
 7503007498717,Salsa macha chile de arbol,Don Emilio,,,,Abarrotes,,off,2024-06-19
-7503007498724,Salsa macha cacahuate,Don Emilio,,,,Botanas,,off,2024-06-19
+7503007498724,Salsa macha cacahuate,Don Emilio,,,,Abarrotes,,off,2026-12-24
 7503007498731,Salsa macha de ajo,Don Emilio,,,,Abarrotes,,off,2024-06-19
 7503007533029,Empalmes,Seis Hermanos,,,,Otros,,off,2026-04-02
 7503007586001,Refresco artesanal de Zacatlan,Delison,325,ml,325 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/300/758/6001/front_es.6.200.jpg,off,2026-04-02
@@ -18765,6 +18801,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503008267022,Bolita De Nue,Gota De Mil,,,,Otros,https://images.openfoodfacts.org/images/products/750/300/826/7022/front_ro.3.200.jpg,off,2024-11-14
 7503008267046,Gota de miel,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/826/7046/front_es.3.200.jpg,off,2026-11-24
 7503008278028,Pay de Manzana,Coronado,950,g,950 g,Panadería,https://images.openfoodfacts.org/images/products/750/300/827/8028/front_es.7.200.jpg,off,2026-04-02
+7503008278776,Mini Dona Con Azúcar Y Canela,Donettd,,,,Panadería,,off,2026-12-28
 7503008278943,Donettes Old Fashion Sabor chocolate,Coronado,748.8,g,748.8 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/827/8943/front_es.7.200.jpg,off,2026-04-02
 7503008304789,bibi polviz,pillo,19,g,19 g,Otros,https://images.openfoodfacts.org/images/products/750/300/830/4789/front_es.3.200.jpg,off,2025-03-10
 7503008307100,Jugo de manzana,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/300/830/7100/front_fr.3.200.jpg,off,2026-04-02
@@ -18790,6 +18827,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503008451643,68% Cacao Chocolate,Mayan,,,,Dulces,,off,2026-02-23
 7503008452862,Mole,Ki' Xocolatl,300,g,300 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/845/2862/front_fr.10.200.jpg,off,2026-03-25
 7503008484016,Linaza Canadiense,Linahealth,500,g,500 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/300/848/4016/front_es.7.200.jpg,off,2026-04-02
+7503008497214,puro jugo de manzana,VILLA de PATOS,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/300/849/7214/front_es.3.200.jpg,off,2026-12-24
 7503008497702,corazón de nuez orgánico,villa de patos,190,,190,Botanas,,off,2025-06-12
 7503008505100,Chorizo muma 100 g,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/300/850/5100/front_es.5.200.jpg,off,2025-05-30
 7503008505155,Chicharrón prensado muma,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/300/850/5155/front_es.3.200.jpg,off,2024-09-08
@@ -19088,6 +19126,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503011466610,"Surileta, Soft Candy, Tamarind, Tamarind",,14.742,g,0.52 ONZ,Dulces,,off,2025-04-19
 7503011472048,Pure Mexican Vanilla Extract,Zanilli,8.4,fl oz,8.4 fl oz,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/147/2048/front_en.3.200.jpg,off,2023-10-09
 7503011472055,Pure Mexican Vanilla Extract,Zanilli,4.2,fl oz,4.2 fl oz,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/147/2055/front_en.4.200.jpg,off,2023-10-10
+7503011472222,Vainilla de Papantla Natural Flavoring,Zanilli,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/147/2222/front_en.3.200.jpg,off,2026-12-23
 7503011617142,Gelatina de mosaico,mosaicos,220,g,220g,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/161/7142/front_es.3.200.jpg,off,2026-01-03
 7503011690404,Pasitas cubiertas con chocolate Choc & Latte,Choc & Latte,100,g,100 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/169/0404/front_es.7.200.jpg,off,2026-04-02
 7503011707034,Pineapple,Tabafresh,,,,Bebidas,,off,2020-04-22
@@ -19421,7 +19460,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503015993044,Chamoy Moralitos,Chiles Tapatios S.a.p.i. de C.v,,,,Dulces,https://images.openfoodfacts.org/images/products/750/301/599/3044/front_es.8.200.jpg,off,2026-10-03
 7503015993129,sala picante&quot;Pablito JR.&quot,Chiles Tapatíos SAPI de CV,350,ml,350 ML,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/599/3129/front_es.7.200.jpg,off,2025-07-28
 7503016015004,Barra con nuez Pecan Nuts,Barrinolas,35,g,35 g,Botanas,https://images.openfoodfacts.org/images/products/750/301/601/5004/front_es.15.200.jpg,off,2026-04-02
-7503016015011,barrinolas,Barrinolas,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/301/601/5011/front_es.3.200.jpg,off,2026-10-14
+7503016015011,barrinolas,Barrinolas,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/301/601/5011/front_es.3.200.jpg,off,2026-12-22
 7503016015028,Barra de avena con chocolate,Barrinolas,35,g,35g,Dulces,https://images.openfoodfacts.org/images/products/750/301/601/5028/front_es.10.200.jpg,off,2026-04-02
 7503016015073,Cereal Cocoa,Nu Wa,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/301/601/5073/front_es.3.200.jpg,off,2026-04-02
 7503016015127,Cereal Cocoa,Nüwa,,,,Abarrotes,,off,2026-02-27
@@ -19985,6 +20024,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503020264115,Chistorra estilo argentino,,,,,Otros,https://images.openfoodfacts.org/images/products/750/302/026/4115/front_es.3.200.jpg,off,2026-12-06
 7503020264184,Oaxaca ahumado,Mi tierra,,,,Lácteos,,off,2026-04-02
 7503020264382,Queso para nachos jalapeño,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/302/026/4382/front_es.3.200.jpg,off,2026-12-02
+7503020264757,Salsa para nachos jalapeño,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/302/026/4757/front_es.3.200.jpg,off,2026-12-21
 7503020270505,dinotito,el rosal,480,,480,Otros,https://images.openfoodfacts.org/images/products/750/302/027/0505/front_es.3.200.jpg,off,2025-05-09
 7503020270512,dinotito corazon,el rosal,480,,480,Otros,https://images.openfoodfacts.org/images/products/750/302/027/0512/front_es.3.200.jpg,off,2025-05-09
 7503020321498,Cacahuate,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/302/032/1498/front_en.3.200.jpg,off,2023-06-23
@@ -20461,11 +20501,12 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503023672092,Galleta surtida 60pz,Serranillo,740,pz,740pz,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2092/front_es.3.200.jpg,off,2025-10-23
 7503023672382,Pay de Queso Zarzamora,Serranillo,60,,60,Lácteos,https://images.openfoodfacts.org/images/products/750/302/367/2382/front_es.3.200.jpg,off,2026-01-24
 7503023672405,Concha Vainilla,El serranillo,75,,75,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2405/front_es.3.200.jpg,off,2025-04-23
-7503023672412,Concha Chocolate,El Serranillo,75,,75,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2412/front_es.3.200.jpg,off,2025-06-03
+7503023672412,Concha Chocolate,El Serranillo,75,,75,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2412/front_es.3.200.jpg,off,2026-12-21
 7503023672436,Rebanada,serranillo,,,,Otros,https://images.openfoodfacts.org/images/products/750/302/367/2436/front_es.4.200.jpg,off,2025-06-03
 7503023672467,Bísquet,El Serranillo,75,,75,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2467/front_es.3.200.jpg,off,2025-08-28
 7503023672542,Muffin vainilla,El Serranillo,,,,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2542/front_es.4.200.jpg,off,2025-05-12
 7503023672559,muffin piña,El Serranillo,,,,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2559/front_es.3.200.jpg,off,2025-05-12
+7503023672597,chocolatin,el serranillo,80,g,80gr,Dulces,https://images.openfoodfacts.org/images/products/750/302/367/2597/front_es.3.200.jpg,off,2026-12-21
 7503023672610,Muffin Chocolate,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/302/367/2610/front_en.3.200.jpg,off,2026-09-06
 7503023687348,betty crocker,,,,,Otros,https://images.openfoodfacts.org/images/products/750/302/368/7348/front_es.3.200.jpg,off,2026-10-07
 7503023687454,Peanut Butter & Chocolate Protein,Nature Valley,,,,Dulces,,off,2026-03-15
@@ -20555,6 +20596,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503024085990,7503024085990,,,,,Otros,https://images.openfoodfacts.org/images/products/750/302/408/5990/front_es.3.200.jpg,off,2025-12-18
 7503024135749,Chocolate Vainilla,María Tepoztlán,,,,Dulces,,off,2026-11-08
 7503024135770,Chocolate Xocolatl Tequila,Maria Tepoztlán,,,,Dulces,,off,2026-11-16
+7503024135787,Chocolate / Xocolatl Milk,María Tepoz,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/302/413/5787/front_en.3.200.jpg,off,2026-12-22
 7503024135800,Chocolate Xocolatl,María Tepoztlán,,,,Dulces,https://images.openfoodfacts.org/images/products/750/302/413/5800/front_en.3.200.jpg,off,2026-08-22
 7503024174243,Pollo en mole,Cocina de Piedra,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/302/417/4243/front_en.3.200.jpg,off,2026-04-02
 7503024174694,Chorizo Con Papa,Cocina De Piedra,,,,Carnes y embutidos,,off,2026-04-02
@@ -20644,13 +20686,13 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503024706031,huevo 12nero,sr. huevo,12,pz,12 pcs,Lácteos,https://images.openfoodfacts.org/images/products/750/302/470/6031/front_es.8.200.jpg,off,2026-11-02
 7503024706048,Huevo 18nero,Sr huevo,18,pz,18 pcs,Lácteos,https://images.openfoodfacts.org/images/products/750/302/470/6048/front_es.3.200.jpg,off,2025-11-07
 7503024706093,Huevo,Sr huevo,30,pz,30 pcs,Lácteos,https://images.openfoodfacts.org/images/products/750/302/470/6093/front_es.3.200.jpg,off,2025-11-07
-7503024779004,Mini muffin chocolate rifel,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/302/477/9004/front_en.3.200.jpg,off,2026-06-28
+7503024779004,muffin chocolate,rifel,84,g,84gr,Panadería,https://images.openfoodfacts.org/images/products/750/302/477/9004/front_en.3.200.jpg,off,2026-12-27
 7503024779011,Mi ni muffin de mantequilla,Rifel,70,g,70g,Lácteos,https://images.openfoodfacts.org/images/products/750/302/477/9011/front_es.3.200.jpg,off,2026-12-05
 7503024779066,pan de,babaj,18,,18,Panadería,https://images.openfoodfacts.org/images/products/750/302/477/9066/front_es.3.200.jpg,off,2025-07-24
 7503024779486,Muffin rifel,Rifel,100,g,100g,Dulces,,off,2026-04-02
 7503024779622,brownie chocolate,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/302/477/9622/front_es.5.200.jpg,off,2026-06-28
 7503024779639,brownie nuez,rifel,60,g,60 g,Botanas,https://images.openfoodfacts.org/images/products/750/302/477/9639/front_es.3.200.jpg,off,2026-07-12
-7503024779745,Cuadrado rifel 43g,,,,,Otros,https://images.openfoodfacts.org/images/products/750/302/477/9745/front_es.3.200.jpg,off,2026-12-05
+7503024779745,Cuadrado rifel 43g,rifel,43,g,43 gr,Otros,https://images.openfoodfacts.org/images/products/750/302/477/9745/front_es.3.200.jpg,off,2026-12-27
 7503024779752,Choco rifel 34g,,,,,Otros,https://images.openfoodfacts.org/images/products/750/302/477/9752/front_es.3.200.jpg,off,2026-11-24
 7503024779851,Muffin pan de muerto,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/302/477/9851/front_es.3.200.jpg,off,2026-12-09
 7503024800555,Chocolate Keto Friendly Barks,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/302/480/0555/front_es.6.200.jpg,off,2026-03-28
@@ -20744,6 +20786,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503025653976,Molida Sin Res,Plant Squad,,,,Carnes y embutidos,,off,2026-04-02
 7503025667591,Bcaas & Glutamina Sabor Mora Limon,,,,,Otros,,off,2026-04-02
 7503025686080,Conos de cajeta,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/302/568/6080/front_en.3.200.jpg,off,2026-11-05
+7503025725802,Tostadas,Productos María Isabel,,,,Panadería,,off,2026-12-26
 7503025737041,Protein,Birdman,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/302/573/7041/front_es.4.200.jpg,off,2026-04-02
 7503025737096,Mezcla de Proteína Vegetal y Fibra Sabor Matcha,Birdman,,,,Limpieza,https://images.openfoodfacts.org/images/products/750/302/573/7096/front_en.3.200.jpg,off,2026-03-17
 7503025737119,Birdman Peacock Plant Meal,Birdman,,,,Otros,,off,2026-05-25
@@ -20798,7 +20841,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503025813455,Salchicha jumbo,,,,,Carnes y embutidos,,off,2026-04-02
 7503025834122,Barra de cereales,Quist,35,g,35 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/302/583/4122/front_es.5.200.jpg,off,2026-04-02
 7503025834139,Quisit nuez de la india,snacks,35,g,35 gr,Botanas,https://images.openfoodfacts.org/images/products/750/302/583/4139/front_es.3.200.jpg,off,2025-12-19
-7503025834146,Quisit nuez,snacks,35,g,35 gr,Botanas,,off,2025-12-19
+7503025834146,Quisit nuez,snacks,35,g,35 gr,Botanas,https://images.openfoodfacts.org/images/products/750/302/583/4146/front_es.4.200.jpg,off,2026-12-22
 7503025834542,Barra de cereal gob,Edomex,,,,Abarrotes,,off,2026-04-02
 7503025984551,Carne De Pollo Oriental,Nutrypollo,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/302/598/4551/front_es.3.200.jpg,off,2026-04-02
 7503025998039,Protein Bar,HP,,,,Abarrotes,,off,2025-09-21
@@ -21362,6 +21405,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503030889063,pan,,,,,Panadería,,off,2025-09-24
 7503030912082,Chorizo sinaloa,San Francisco,200,g,200gr,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/303/091/2082/front_es.3.200.jpg,off,2024-05-03
 7503030948302,Galletas integrales,,,,,Panadería,,off,2026-04-02
+7503030965194,barra,,939,,939,Abarrotes,https://images.openfoodfacts.org/images/products/750/303/096/5194/front_es.3.200.jpg,off,2026-12-22
 7503030969000,Mango Enchilado,saladino,400,g,400g,Otros,https://images.openfoodfacts.org/images/products/750/303/096/9000/front_en.3.200.jpg,off,2025-01-09
 7503030969031,Saladino Fruit & Nut Mix,Genapro,,,,Botanas,,off,2026-10-13
 7503030969352,Granola con uva pasa,Saladino,,,,Abarrotes,,off,2026-04-02
@@ -21593,6 +21637,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503034466635,Family Guard,sc-johnson,275,ml,275 ml,Otros,https://images.openfoodfacts.org/images/products/750/303/446/6635/front_es.3.200.jpg,off,2025-02-13
 7503034487241,Agua natural Frambuesa,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/303/448/7241/front_es.3.200.jpg,off,2026-12-08
 7503034492030,Fresh Blueberries,,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/303/449/2030/front_en.3.200.jpg,off,2026-12-07
+7503034551102,Cacahuate,Disfruto Nuts,,,,Botanas,https://images.openfoodfacts.org/images/products/750/303/455/1102/front_en.3.200.jpg,off,2026-12-23
 7503034672050,Botana Barcel Runners sabor salsa picante,Barcel,280,g,280 g,Abarrotes,https://images.openfoodfacts.org/images/products/750/303/467/2050/front_en.8.200.jpg,off,2026-04-02
 7503034672067,Príncipe avellana tentación,Marinela,315,g,315 g 5 paquetes,Panadería,https://images.openfoodfacts.org/images/products/750/303/467/2067/front_es.9.200.jpg,off,2026-08-31
 7503034672074,Principe Avellana,,,,,Otros,https://images.openfoodfacts.org/images/products/750/303/467/2074/front_es.3.200.jpg,off,2026-05-29
@@ -21724,7 +21769,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503035899005,Amarea obleas,,,,,Panadería,https://images.openfoodfacts.org/images/products/750/303/589/9005/front_fr.3.200.jpg,off,2023-01-09
 7503035899548,Obleas Protein Chocolate,Amarea,,,,Panadería,https://images.openfoodfacts.org/images/products/750/303/589/9548/front_es.3.200.jpg,off,2026-11-14
 7503035899555,Oblea con proteína,Amarea,,,,Panadería,,off,2026-11-10
-7503035932108,Hojuela de papa,Las Toluqueñas,60,g,60 g,Otros,https://images.openfoodfacts.org/images/products/750/303/593/2108/front_es.3.200.jpg,off,2023-02-14
+7503035932108,Hojuela de papa,Las Toluqueñas,60,g,60 g,Otros,https://images.openfoodfacts.org/images/products/750/303/593/2108/front_es.3.200.jpg,off,2026-12-27
 7503036022112,Organic Chia Seeds/Semillas Orgánicas de Chía,NBF,,,,Botanas,,off,2024-06-19
 7503036022129,Organic Chia Seeds/Semillas Orgánicas de Chía,NBF,,,,Botanas,,off,2024-06-19
 7503036093815,sopa yiko,yiko,65,g,65 gr,Abarrotes,https://images.openfoodfacts.org/images/products/750/303/609/3815/front_es.3.200.jpg,off,2026-11-29
@@ -21901,6 +21946,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503037791543,Carne Molida De Res,Wild Fork,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/303/779/1543/front_es.3.200.jpg,off,2026-04-02
 7503037791826,Arrachera de Cerdo,Wild Fork,,,,Carnes y embutidos,,off,2026-09-16
 7503038008107,Miel Abeja Náhuatl,Laboratorio de la Miel por Abejedario,125,ml,125 ml,Abarrotes,https://images.openfoodfacts.org/images/products/750/303/800/8107/front_es.3.200.jpg,off,2026-04-02
+7503038067012,Quesillo,,,,,Otros,https://images.openfoodfacts.org/images/products/750/303/806/7012/front_fr.3.200.jpg,off,2026-12-23
 7503038200020,Molitlán Atole Estilo Maíz Cacahuazintle,Molitlán,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/303/820/0020/front_es.3.200.jpg,off,2026-11-21
 7503038209016,Omega 3 Alga,Birdman Premium Omega 3,,,,Otros,https://images.openfoodfacts.org/images/products/750/303/820/9016/front_es.3.200.jpg,off,2026-10-31
 7503038209429,Probióticos,Wellness Series,,,,Otros,,off,2026-10-17
@@ -22021,7 +22067,10 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503040679548,Tuna,Nair Plus,5,oz,5 oz,Otros,https://images.openfoodfacts.org/images/products/750/304/067/9548/front_en.3.200.jpg,off,2025-12-03
 7503040801178,Milk Candy,La Molienda,3,oz,3 oz,Lácteos,https://images.openfoodfacts.org/images/products/750/304/080/1178/front_en.3.200.jpg,off,2024-06-01
 7503040801215,Muela Coconut Candy,La Molienda,,,,Dulces,,off,2026-11-06
-7503040995266,Papas Clasicas (Papas Fritas Con Sal),Lecaroz,,,,Botanas,https://images.openfoodfacts.org/images/products/750/304/099/5266/front_es.4.200.jpg,off,2026-04-02
+7503040862001,el rey Montenegro salado,,,,,Otros,https://images.openfoodfacts.org/images/products/750/304/086/2001/front_es.3.200.jpg,off,2026-12-22
+7503040862032,el rey Montenegro japones,,130,g,130gr,Otros,https://images.openfoodfacts.org/images/products/750/304/086/2032/front_es.3.200.jpg,off,2026-12-22
+7503040862285,el rey Montenegro combo,,90,g,90gr,Otros,https://images.openfoodfacts.org/images/products/750/304/086/2285/front_es.3.200.jpg,off,2026-12-22
+7503040995266,Papas Clasicas (Papas Fritas Con Sal),Lecaroz,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/304/099/5266/front_es.4.200.jpg,off,2026-12-24
 7503041136088,Dark Turtle Fudge,Dayrise,,,,Otros,,off,2025-08-19
 7503041627005,Cacao en Polvo Natural,abkkao,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/750/304/162/7005/front_es.26.200.jpg,off,2026-04-02
 7503041640011,Electrolit Maracuyá,Electrolit,500,ml,500 ml,Bebidas,https://images.openfoodfacts.org/images/products/750/304/164/0011/front_es.4.200.jpg,off,2026-11-08
@@ -22037,7 +22086,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503044154003,Medallón Redondo De Atún Aleta Amarilla,Suna,,,,Enlatados,https://images.openfoodfacts.org/images/products/750/304/415/4003/front_es.3.200.jpg,off,2026-04-02
 7503044233180,corona zero,corona,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/304/423/3180/front_en.3.200.jpg,off,2026-08-03
 7503044233241,Six bud light 330ml,Anheuser-busch. Inc,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/304/423/3241/front_es.15.200.jpg,off,2026-03-15
-7503044233753,Cerveza,Modelo,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/304/423/3753/front_en.3.200.jpg,off,2026-06-20
+7503044233753,Cerveza,Modelo,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/304/423/3753/front_en.3.200.jpg,off,2026-12-25
 7503044233760,Modelo 0% dorada,Modelo,,,,Otros,https://images.openfoodfacts.org/images/products/750/304/423/3760/front_en.3.200.jpg,off,2026-03-29
 7503044233791,Cerveza Negra 0%,Modelo,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/304/423/3791/front_ro.6.200.jpg,off,2026-04-13
 7503044233807,Modelo Dorada 0% Alcohol,Modelo,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/304/423/3807/front_de.4.200.jpg,off,2026-04-02
@@ -22142,6 +22191,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503048873474,Soul Frambuesa,Wild Foods,,,,Otros,,off,2026-08-29
 7503048873481,Soul manzana,,,,,Otros,https://images.openfoodfacts.org/images/products/750/304/887/3481/front_en.3.200.jpg,off,2026-10-21
 7503048873528,Soul frambuesa,,,,,Otros,https://images.openfoodfacts.org/images/products/750/304/887/3528/front_en.3.200.jpg,off,2026-10-21
+7503048873696,Protein Munchy Chewy Ultra Chocolate,Wild,,,,Dulces,https://images.openfoodfacts.org/images/products/750/304/887/3696/front_en.3.200.jpg,off,2026-12-23
 7503048878042,Monchi Bombas,,,,,Otros,https://images.openfoodfacts.org/images/products/750/304/887/8042/front_es.3.200.jpg,off,2026-10-16
 7503048918038,Chicharrón de Harina,Rancho González,,,,Carnes y embutidos,,off,2026-09-18
 7503049547077,Salsa Ranchera,Gavilla,,,,Abarrotes,,off,2026-11-16
@@ -22274,9 +22324,12 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503055089219,Chocolate Obscuro 85% Cacao,Picard Chocolates,,,,Dulces,,off,2026-12-20
 7503055089226,Chocolate Obscuro 90% Cacao,Picard Chocolates,,,,Dulces,,off,2026-12-14
 75030551,Flan vainilla,Yoplait,100,,100,Abarrotes,https://images.openfoodfacts.org/images/products/75030551/front_es.7.200.jpg,off,2026-03-28
+7503055127058,Queso Cheddar Reduced Fat,Don Domenico,,,,Lácteos,,off,2026-12-27
 7503055127065,Monterrey Jack Queso,Don Domenico,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/305/512/7065/front_en.3.200.jpg,off,2026-04-20
 7503055127072,Queso Mozzarela Reduced Fat,Don Domenico,,,,Lácteos,,off,2026-06-15
+7503055386035,Kombucha de Naranja & Cúrcuma,Umani,,,,Bebidas,,off,2026-12-27
 7503055386042,Kombucha De Hoja De Higo,Umani,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/305/538/6042/front_es.3.200.jpg,off,2026-06-03
+7503055404012,Protein bar,Explobar,,,,Abarrotes,,off,2026-12-23
 7503055404029,Barra Proteína Moka,Explor,,,,Abarrotes,,off,2026-12-11
 7503055404043,Chocolate Bites,Explo,,,,Dulces,,off,2026-07-15
 7503055404067,Soya Inflada,Explo Pro,,,,Abarrotes,,off,2026-11-02
@@ -22289,7 +22342,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503056120263,Granola artesanal,Yema,,,,Abarrotes,,off,2026-08-31
 7503056120461,Arándano Deshidratado,Yema & co,,,,Otros,,off,2026-08-13
 7503056120744,Bowl de Salmón,Yema,,,,Otros,,off,2026-11-20
-7503056151106,Papas Fritas con Aceite de Aguacate Creamy Jalapeño,,,,,Botanas,https://images.openfoodfacts.org/images/products/750/305/615/1106/front_fr.3.200.jpg,off,2026-08-27
+7503056151106,Papas Fritas con Aceite de Aguacate Creamy Jalapeño,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/305/615/1106/front_fr.3.200.jpg,off,2026-12-22
 7503056287010,Eaterz Peanut Butter,Eaterz,,,,Otros,,off,2026-04-20
 7503056329086,Chipotle Pecans,Blue Mountain,,,,Abarrotes,,off,2025-11-17
 7503056453705,Delou gomita sin azúcar Jamaica enchilada,,,,,Dulces,https://images.openfoodfacts.org/images/products/750/305/645/3705/front_en.3.200.jpg,off,2026-10-23
@@ -22305,6 +22358,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503057040454,Falcon Protein Vanilla,Birdman,,,,Abarrotes,,off,2026-06-30
 7503057040539,Proteína Vegetal,Birdman,,,,Abarrotes,,off,2026-09-20
 7503057040546,Falcon Performance Choco Bronze,Birdman,,,,Otros,,off,2026-08-09
+7503057040553,Vanilla Protein,Birdman,,,,Abarrotes,,off,2026-12-21
 7503057040690,Falcon Proteína Vegetal Vainilla,Birdman,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/305/704/0690/front_en.3.200.jpg,off,2026-09-07
 7503057040874,Falcon Plant-Based Protein Vanilla +,Birdman,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/305/704/0874/front_en.3.200.jpg,off,2026-09-08
 7503057290224,Japanese Peanut,La Molienda,,,,Otros,https://images.openfoodfacts.org/images/products/750/305/729/0224/front_en.3.200.jpg,off,2026-03-22
@@ -22339,7 +22393,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7503060141056,Lasaña de Carne en su Jugo,Tucumán,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/306/014/1056/front_en.3.200.jpg,off,2026-07-06
 7503060415003,Grape Tomatoes Finka,,283,g,12x1 pt 283 grs,Otros,,off,2026-04-27
 7503060415201,TOV,,,,,Otros,https://images.openfoodfacts.org/images/products/750/306/041/5201/front_es.3.200.jpg,off,2026-11-23
-7503060466012,Tajin Clasico,Tajín,,,,Otros,,off,2026-12-03
+7503060466012,Tajin Clasico,Tajín,,,,Abarrotes,,off,2026-12-24
 7503061248075,Jamón de Trigo,Meathical,,,,Carnes y embutidos,,off,2026-11-29
 7503061517126,Papas Onduladas Con Sabor A La Botanera,NaturaSol,,,,Botanas,,off,2026-08-22
 7503061517287,Papas Salsa Verde,Naturasol Herdez,,,,Botanas,,off,2026-11-20
@@ -22411,7 +22465,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 75040789,Alka barra cer,,,,,Abarrotes,,off,2026-03-09
 75040840,Bonafont,Bonafont,250,ml,250 ml,Bebidas,https://images.openfoodfacts.org/images/products/75040840/front_es.11.200.jpg,off,2026-04-02
 75041588,Sweet’n salty mix,,,,,Botanas,https://images.openfoodfacts.org/images/products/75041588/front_en.3.200.jpg,off,2023-08-28
-75041670,Corona Extra,Corona,330,ml,330 ml,Bebidas,https://images.openfoodfacts.org/images/products/75041670/front_es.105.200.jpg,off,2026-11-18
+75041670,Corona Extra,Corona,330,ml,330 ml,Bebidas,https://images.openfoodfacts.org/images/products/75041670/front_es.105.200.jpg,off,2026-12-21
 75042660,Lala Entera,Lala,250,ml,250 ml,Lácteos,https://images.openfoodfacts.org/images/products/75042660/front_es.10.200.jpg,off,2026-04-02
 75042707,Leche deslactosada,Lala,250,ml,250 ml,Lácteos,https://images.openfoodfacts.org/images/products/75042707/front_es.8.200.jpg,off,2026-04-02
 75042790,Danette Coco Danone,Danone,100,g,100 g,Abarrotes,https://images.openfoodfacts.org/images/products/75042790/front_es.11.200.jpg,off,2024-01-18
@@ -22918,6 +22972,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7506306255067,Axe Peach Infusion,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/630/625/5067/front_en.3.200.jpg,obf,2026-08-10
 7506306255364,Rexona sexy bouquet,Rexona,80,,80,Higiene personal,https://images.openbeautyfacts.org/images/products/750/630/625/5364/front_es.4.200.jpg,obf,2026-08-08
 7506306256927,Axe Ed. Limon White Vetiver,,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/630/625/6927/front_en.3.200.jpg,obf,2026-08-10
+7506306257917,DermaCare Caspa Control Acondicionador,Unilever,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/630/625/7917/front_en.3.200.jpg,obf,2026-12-21
 7506306300330,CALDO DE RES EN POLVO 200g,Knorr,200,g,200 G,Abarrotes,https://images.openfoodfacts.org/images/products/750/630/630/0330/front_es.8.200.jpg,off,2026-07-28
 7506306300354,Caldo de Res,Knorr,11,g,8 cubos de 11 g c/u,Abarrotes,https://images.openfoodfacts.org/images/products/750/630/630/0354/front_es.17.200.jpg,off,2026-04-02
 7506306300385,Empanizador,Knorr,,,,Otros,,off,2025-11-04
@@ -23425,6 +23480,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7506443109858,Yoghurt Bebible Fresa,Danone,,,,Lácteos,,off,2026-12-06
 7506443109896,Yoghurt griego Triple Zero,Oikos,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/644/310/9896/front_en.3.200.jpg,off,2026-11-20
 7506443109902,Oikos triple cero natural,Danone,,,,Otros,https://images.openfoodfacts.org/images/products/750/644/310/9902/front_es.5.200.jpg,off,2026-11-29
+7506443109919,"Yoghurt griego descremado sabor fresa, deslactosado",Oikos,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/644/310/9919/front_en.3.200.jpg,off,2026-12-26
 7506443109926,Oikos Triple Zero,Danone,,,,Otros,,off,2026-12-04
 7506443109957,Oikos triple cero vainilla deslactosado,Oikos,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/644/310/9957/front_es.4.200.jpg,off,2026-11-23
 7506443109964,Oikos,,,,,Otros,https://images.openfoodfacts.org/images/products/750/644/310/9964/front_en.3.200.jpg,off,2026-10-31
@@ -23607,6 +23663,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7506475120579,Trix,Nestlé,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/647/512/0579/front_en.3.200.jpg,off,2026-12-11
 7506475120784,nan3,nan,4170661402,,4170661402,Otros,,off,2025-05-26
 7506475120838,Carlos V Chocoflakes,Carlos V,,,,Otros,https://images.openfoodfacts.org/images/products/750/647/512/0838/front_es.10.200.jpg,off,2026-04-02
+7506475121262,Trix,Nestlé,,,,Otros,,off,2026-12-25
 7506475121613,Nutri Advance x 800g,,,,,Otros,https://images.openfoodfacts.org/images/products/750/647/512/1613/front_es.3.200.jpg,off,2026-09-08
 7506475121705,kit kat navidad,Nestlé,,,,Otros,https://images.openfoodfacts.org/images/products/750/647/512/1705/front_es.3.200.jpg,off,2026-01-02
 7506475121927,kit Kat 4 pz,Nestle,,,,Otros,https://images.openfoodfacts.org/images/products/750/647/512/1927/front_es.7.200.jpg,off,2025-05-31
@@ -23855,6 +23912,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7506495089245,Jugo Rojo,Great Value,,,,Bebidas,https://images.openfoodfacts.org/images/products/750/649/508/9245/front_es.7.200.jpg,off,2026-11-09
 7506495092665,Palomitas extra mantequilla,Great Value,,,,Lácteos,,off,2026-03-23
 7506495092672,palomitas,7 506495. 092672,,,,Botanas,,off,2025-10-20
+7506495092696,Queso Manchego Rebanado,Great Value,,,,Lácteos,,off,2026-12-25
 7506495092788,Waffles sabor mantequilla,Great Value,310,g,310 g,Congelados,https://images.openfoodfacts.org/images/products/750/649/509/2788/front_en.3.200.jpg,off,2026-12-07
 7506495094782,Barras de granola con Caramelo y Cacahuate,Great Value,,,,Dulces,,off,2026-11-29
 7506495095307,Ensalada Rusa,Great Value,,,,Otros,https://images.openfoodfacts.org/images/products/750/649/509/5307/front_en.3.200.jpg,off,2026-10-04
@@ -23897,6 +23955,8 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7506634936973,Mezcla Primavera Valley Foods,Valley Foods,,,,Abarrotes,,off,2026-07-22
 7506634946927,Queso manchego 8 rebanadas,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/663/494/6927/front_es.3.200.jpg,off,2026-11-29
 7506634946934,Queso manchego Precissimo,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/663/494/6934/front_es.3.200.jpg,off,2026-11-12
+7506634946941,Queso crema rebanada,,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/663/494/6941/front_es.3.200.jpg,off,2026-12-21
+7506634954793,Nacho dip tocino,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/663/495/4793/front_es.3.200.jpg,off,2026-12-21
 75066390,Nugs 20gr,De La Rosa,,,,Otros,https://images.openfoodfacts.org/images/products/75066390/front_es.5.200.jpg,off,2026-03-28
 7506656100109,M&M's Crema de Cacahuate,M&M's,,,,Lácteos,https://images.openfoodfacts.org/images/products/750/665/610/0109/front_ro.3.200.jpg,off,2026-09-14
 7506658205659,Stranger Things Gomitas,Great Value,,,,Dulces,,off,2026-04-02
@@ -23965,7 +24025,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 75076849,Organic Black Seed,,,,,Otros,https://images.openfoodfacts.org/images/products/75076849/front_fr.3.200.jpg,off,2023-08-28
 75076894,Griego Natural Sin Azucar Bajo En Grasa,Lala,,,,Lácteos,https://images.openfoodfacts.org/images/products/75076894/front_es.12.200.jpg,off,2026-03-12
 75076962,Méditerranée,Liberté,,,,Otros,https://images.openfoodfacts.org/images/products/75076962/front_en.3.200.jpg,off,2026-04-02
-75076986,Jugo de naranja,Jumex,,,,Bebidas,https://images.openfoodfacts.org/images/products/75076986/front_fr.3.200.jpg,off,2026-03-26
+75076986,Jugo de naranja,Jumex,,,,Bebidas,https://images.openfoodfacts.org/images/products/75076986/front_fr.3.200.jpg,off,2026-12-24
 75077341,Tono Uniforme Orquídeas & Açaí Antitranspirante Roll-On,Unilever,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/75077341/front_es.3.200.jpg,obf,2026-12-12
 75077532,vitapirena,vICK,,,,Abarrotes,,off,2026-05-08
 75078898,Axion 220ml,,,,,Otros,https://images.openfoodfacts.org/images/products/75078898/front_en.3.200.jpg,off,2025-05-20
@@ -23999,6 +24059,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7508304316528,Chorizo casero del bueno 250 G,,,,,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/830/431/6528/front_es.3.200.jpg,off,2024-04-26
 7508304351437,Grano de elote,Leguver,110,g,110g,Enlatados,https://images.openfoodfacts.org/images/products/750/830/435/1437/front_es.3.200.jpg,off,2026-07-03
 7508304351475,Chicharos,Terra Noble,220,g,220g,Enlatados,https://images.openfoodfacts.org/images/products/750/830/435/1475/front_es.3.200.jpg,off,2026-07-17
+7508304351550,Ensalada de Verduras,Leguver,220,g,220 g,Bebidas,https://images.openfoodfacts.org/images/products/750/830/435/1550/front_es.3.200.jpg,off,2026-12-24
 7508304352359,Mortadela Caracas,,500,mg,500 mg,Carnes y embutidos,https://images.openfoodfacts.org/images/products/750/830/435/2359/front_es.4.200.jpg,off,2025-05-25
 7508315010019,Hogaza De Pan Con Masa Madre,Larina Panadería,,,,Panadería,,off,2026-04-02
 7508315010026,English Muffins de Masa Madre,Larina,,,,Panadería,,off,2026-08-22
@@ -24030,7 +24091,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7509473928222,Queso Adobera,Don Matías,,,,Lácteos,,off,2026-02-23
 7509546000343,Colgate Triple Acción,Colgate,100,ml,100 ml,Higiene personal,https://images.openfoodfacts.org/images/products/750/954/600/0343/front_es.14.200.jpg,off,2026-09-01
 7509546000350,colgaste,Colgate,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/954/600/0350/front_es.5.200.jpg,obf,2026-08-15
-7509546000985,Pasta Colgate,Colgate,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/954/600/0985/front_es.50.200.jpg,obf,2026-10-06
+7509546000985,Pasta Colgate,Colgate,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/954/600/0985/front_es.50.200.jpg,obf,2026-12-21
 7509546003108,Pasta de dientes 50ml,,,,,Abarrotes,https://images.openfoodfacts.org/images/products/750/954/600/3108/front_es.7.200.jpg,off,2026-03-05
 7509546004471,Lady wild freesia,Colgate,45,g,45g,Higiene personal,https://images.openfoodfacts.org/images/products/750/954/600/4471/front_es.13.200.jpg,off,2026-07-24
 7509546004488,lady speed stick,orchard blossom,45,g,45 g,Otros,https://images.openfoodfacts.org/images/products/750/954/600/4488/front_en.4.200.jpg,off,2026-04-04
@@ -24254,6 +24315,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7509552843026,Dream Long Liss Shampoo Super Liss,L'Oréal,400,ml,400 ml,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/284/3026/front_es.7.200.jpg,obf,2023-05-03
 7509552843620,Revitalift,Loreal Paris,,,,Higiene personal,,obf,2026-07-02
 7509552843705,loreal,agua macerar hidratante,,,,Otros,,off,2025-01-04
+7509552844047,Express Aclara Vitamina C Crema Hidratante FPS 30,Garnier SkinActive,50,ml,50ml,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/284/4047/front_en.3.200.jpg,obf,2026-12-27
 7509552844153,Hair food banana,L'Oréal,300,ml,300ml,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/284/4153/front_es.7.200.jpg,obf,2023-09-12
 7509552844160,7509552844160,Fructis,300,ml,300ml,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/284/4160/front_es.9.200.jpg,obf,2026-08-08
 7509552844207,Acondicionador Hair Food Coco,Fructis,300,ml,300 ml,Higiene personal,https://images.openfoodfacts.org/images/products/750/955/284/4207/front_es.4.200.jpg,off,2025-08-14
@@ -24311,10 +24373,12 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7509552931143,glycolic gloss,elvive,,,,Higiene personal,,obf,2025-05-01
 7509552932164,Shampoo fortificante,Garnier Fructis,,,,Higiene personal,,obf,2025-08-09
 7509552933369,express aclara,Garnier skinactive,,,,Higiene personal,,obf,2026-08-07
+7509552944914,Express Aclara Sérum Booster Anti-Imperfecciones,Garnier SkinActive,30,ml,30ml,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/294/4914/front_es.3.200.jpg,obf,2026-12-27
 7509552949889,vogue,,,,,Otros,,off,2025-02-07
 7509552961485,Elvive Dream Liso Shampoo Liso Efecto Keratina,L'Oréal,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/296/1485/front_en.8.200.jpg,obf,2026-12-12
 7509552962642,Shampoo borrador de daño,Fructis,350,ml,350 ml,Higiene personal,https://images.openfoodfacts.org/images/products/750/955/296/2642/front_es.3.200.jpg,off,2026-09-14
 7509552964165,Probióticos Fuerza,garnier,,,,Higiene personal,https://images.openfoodfacts.org/images/products/750/955/296/4165/front_es.6.200.jpg,off,2025-09-17
+7509552973136,Express Aclara Anti-Imperfecciones Air Gel Matificante,Garnier SkinActive,50,ml,50ml,Higiene personal,https://images.openbeautyfacts.org/images/products/750/955/297/3136/front_en.3.200.jpg,obf,2026-12-27
 7509552979558,Serum Dream Liso,Elvive,100,ml,100 ml,Higiene personal,https://images.openfoodfacts.org/images/products/750/955/297/9558/front_es.6.200.jpg,off,2026-05-09
 75097523,Arachidi cameo snack friends,Cameo,,,,Botanas,https://images.openfoodfacts.org/images/products/75097523/front_it.3.200.jpg,off,2026-03-31
 75098193,Napolitain,LU,,,,Otros,https://images.openfoodfacts.org/images/products/75098193/front_fr.3.200.jpg,off,2026-03-26
@@ -24342,7 +24406,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 75717476,Hot nuts original,Hot Nuts,,,,Otros,https://images.openfoodfacts.org/images/products/75717476/front_es.6.200.jpg,off,2021-08-18
 75811006,Agua Bonafont,Bonafont,,,,Bebidas,https://images.openfoodfacts.org/images/products/75811006/front_es.4.200.jpg,off,2026-04-02
 7581211479463,Chorizo vegano premium,Healthy evolution,450,g,450g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/758/121/147/9463/front_es.5.200.jpg,off,2026-08-27
-7590002009635,head,head,,,,Otros,https://images.openfoodfacts.org/images/products/759/000/200/9635/front_en.4.200.jpg,off,2026-12-12
+7590002009635,head,head,,,,Higiene personal,https://images.openbeautyfacts.org/images/products/759/000/200/9635/front_en.4.200.jpg,obf,2026-12-22
 7590002012468,VICK VapoRub 50g,,,,,Otros,https://images.openfoodfacts.org/images/products/759/000/201/2468/front_en.8.200.jpg,off,2026-04-25
 7590002036457,Vick pyrena,,,,,Otros,https://images.openfoodfacts.org/images/products/759/000/203/6457/front_en.3.200.jpg,off,2026-04-11
 7590002040003,Dawni pureza silvestre,,,,,Otros,https://images.openfoodfacts.org/images/products/759/000/204/0003/front_es.9.200.jpg,off,2026-03-04
@@ -24354,7 +24418,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7610700017241,Naranja menta,Ricola,27.5,g,27.5g,Dulces,https://images.openfoodfacts.org/images/products/761/070/001/7241/front_es.6.200.jpg,off,2026-07-29
 7613031300655,NESTLE CHEERIOS Multigrain Cerealien,Nestlé,375,g,375 g,Abarrotes,https://images.openfoodfacts.org/images/products/761/303/130/0655/front_de.73.200.jpg,off,2026-06-05
 7613031587377,Cappuccino Skinny,NGD,7,g,7 g,Abarrotes,https://images.openfoodfacts.org/images/products/761/303/158/7377/front_es.46.200.jpg,off,2026-07-15
-7613032396350,Cortado Espresso Macchiato,Nescafé,100.8,g,100.8 g,Abarrotes,https://images.openfoodfacts.org/images/products/761/303/239/6350/front_es.52.200.jpg,off,2026-12-18
+7613032396350,Cortado Espresso Macchiato,Nescafé,100.8,g,100.8 g,Abarrotes,https://images.openfoodfacts.org/images/products/761/303/239/6350/front_es.52.200.jpg,off,2026-12-23
 7613032864491,Chai Tea Latte,Nescafe,8,g,8 g,Bebidas,https://images.openfoodfacts.org/images/products/761/303/286/4491/front_es.8.200.jpg,off,2026-04-02
 7613032870652,Latte Macchiato Vainilla,Nescafé,1,,1 milk capsule,Abarrotes,https://images.openfoodfacts.org/images/products/761/303/287/0652/front_es.8.200.jpg,off,2026-04-02
 7613033024290,Dolce Gusto latte macchiato caramel,Nescafé,1,,1 milk capsule,Dulces,https://images.openfoodfacts.org/images/products/761/303/302/4290/front_es.9.200.jpg,off,2026-04-02
@@ -24382,7 +24446,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7622201801229,Trident Splash Menta y Vainilla,Trident,17.1,g,0.6 oz (17.1 g),Dulces,https://images.openfoodfacts.org/images/products/762/220/180/1229/front_en.15.200.jpg,off,2026-04-02
 7622202231742,Mixterio boo,Vero,,,,Dulces,https://images.openfoodfacts.org/images/products/762/220/223/1742/front_es.4.200.jpg,off,2025-12-12
 7622202232473,Paleta Payaso Snow,Ricolino,,,,Dulces,,off,2026-03-01
-7622202261084,Bubulubu,,,,,Otros,https://images.openfoodfacts.org/images/products/762/220/226/1084/front_en.3.200.jpg,off,2026-07-23
+7622202261084,Bubulubu,,,,,Otros,https://images.openfoodfacts.org/images/products/762/220/226/1084/front_en.3.200.jpg,off,2026-12-21
 7622202261343,Bubulubo dark,,,,,Otros,https://images.openfoodfacts.org/images/products/762/220/226/1343/front_es.3.200.jpg,off,2026-12-09
 7622202262753,Cajeta cero,Coronado,,,,Dulces,,off,2026-04-02
 7622202263415,Panditas choco,,,,,Otros,https://images.openfoodfacts.org/images/products/762/220/226/3415/front_en.3.200.jpg,off,2026-02-04
@@ -24412,7 +24476,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7622210270689,Queso Crema Philadelphia Chipotle,Philadelphia,150,g,150 g,Abarrotes,https://images.openfoodfacts.org/images/products/762/221/027/0689/front_es.9.200.jpg,off,2026-04-02
 7622210288127,Philadelphia Light,Philadelphia,144,g,144 g,Lácteos,https://images.openfoodfacts.org/images/products/762/221/028/8127/front_es.9.200.jpg,off,2026-04-02
 7622210288431,Rebanadas de queso Philadelphia original,Philadelphia,144,g,144 g,Abarrotes,https://images.openfoodfacts.org/images/products/762/221/028/8431/front_es.16.200.jpg,off,2026-03-27
-7622210318800,Oreo Original,Oreo,66,g,66 g,Panadería,https://images.openfoodfacts.org/images/products/762/221/031/8800/front_es.59.200.jpg,off,2026-12-11
+7622210318800,Oreo Original,Oreo,66,g,66 g,Panadería,https://images.openfoodfacts.org/images/products/762/221/031/8800/front_es.59.200.jpg,off,2026-12-27
 7622210416186,Chips ahoy black & white,Nabisco,285,g,285 g,Panadería,https://images.openfoodfacts.org/images/products/762/221/041/6186/front_es.8.200.jpg,off,2026-04-02
 7622210416216,Chips Ahoy!,Nabisco,266,g,266 g,Panadería,https://images.openfoodfacts.org/images/products/762/221/041/6216/front_es.4.200.jpg,off,2026-04-02
 7622210427045,Cherry-Lyptus,Halls,25.2,g,25.2 g,Dulces,https://images.openfoodfacts.org/images/products/762/221/042/7045/front_es.14.200.jpg,off,2026-08-16
@@ -24506,7 +24570,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 7622300722470,Oreo cobertura sabor a chocolate blanco,Nabisco,262.4,g,262.4 g,Panadería,https://images.openfoodfacts.org/images/products/762/230/072/2470/front_es.8.200.jpg,off,2026-04-02
 7622300724764,Oreo,Nabisco,216,g,216 g,Panadería,https://images.openfoodfacts.org/images/products/762/230/072/4764/front_es.9.200.jpg,off,2026-04-02
 7622300724788,Oreo,Oreo,324,g,324 g,Panadería,https://images.openfoodfacts.org/images/products/762/230/072/4788/front_es.8.200.jpg,off,2026-04-02
-7622300744663,Original,Oreo,220,g,220 g (5 x 44 g),Panadería,https://images.openfoodfacts.org/images/products/762/230/074/4663/front_es.198.200.jpg,off,2026-12-04
+7622300744663,Oreo Original x5,Oreo,220,g,220 g (5 x 44 g),Panadería,https://images.openfoodfacts.org/images/products/762/230/074/4663/front_es.198.200.jpg,off,2026-12-21
 7622300744724,Galletas Chips Ahoy Regular 114 GRS,Nabisco,114,g,114 g,Panadería,https://images.openfoodfacts.org/images/products/762/230/074/4724/front_es.15.200.jpg,off,2026-04-02
 7622300744793,Galletas Black &white Chips Ahoy 114GR,Nabisco,114,g,114 g,Panadería,https://images.openfoodfacts.org/images/products/762/230/074/4793/front_es.7.200.jpg,off,2026-04-02
 7635315300403,Burrito chata carne asada con queso,,,,,Lácteos,https://images.openfoodfacts.org/images/products/763/531/530/0403/front_en.3.200.jpg,off,2026-03-08
@@ -24698,7 +24762,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 8000500220535,Nutella,Nutella,1,kg,1 kg,Abarrotes,https://images.openfoodfacts.org/images/products/800/050/022/0535/front_es.23.200.jpg,off,2026-07-20
 8000500245682,8000500245682,Kinder,,,,Dulces,https://images.openfoodfacts.org/images/products/800/050/024/5682/front_es.15.200.jpg,off,2026-05-26
 8000500248607,Ferreroche colection 162g,,,,,Otros,https://images.openfoodfacts.org/images/products/800/050/024/8607/front_fr.8.200.jpg,off,2026-06-24
-8000500267035,delice cacao,Ferrero Technical Services Srl,39,g,39 g,Panadería,https://images.openfoodfacts.org/images/products/800/050/026/7035/front_es.424.200.jpg,off,2026-12-18
+8000500267035,delice cacao,Ferrero Technical Services Srl,39,g,39 g,Panadería,https://images.openfoodfacts.org/images/products/800/050/026/7035/front_es.424.200.jpg,off,2026-12-23
 8000500378502,ferrero 125g,Ferrero Rocher,,,,Otros,https://images.openfoodfacts.org/images/products/800/050/037/8502/front_en.3.200.jpg,off,2025-08-20
 8000500385593,nutella,ferrero,,,,Abarrotes,,off,2026-04-02
 8000500454695,Ferrero 75g,,,,,Otros,https://images.openfoodfacts.org/images/products/800/050/045/4695/front_en.3.200.jpg,off,2026-05-26
@@ -24969,6 +25033,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 8412737500593,Crema de almendras con fructosa,Nectina,500,g,500 g,Abarrotes,https://images.openfoodfacts.org/images/products/841/273/750/0593/front_es.23.200.jpg,off,2026-03-27
 8412737500623,Crema de almendras,Nectina,500,g,500 g,Abarrotes,https://images.openfoodfacts.org/images/products/841/273/750/0623/front_es.40.200.jpg,off,2026-03-13
 8413700003264,Perejil molido,Carmencita,12,g,12 g,Abarrotes,https://images.openfoodfacts.org/images/products/841/370/000/3264/front_es.3.200.jpg,off,2026-03-27
+8414753000026,Anchoa En Aceite De girasol,caprimar,50,g,50 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/841/475/300/0026/front_es.62.200.jpg,off,2026-12-23
 8414801001494,Ángulo,Angulo,500,g,500 g,Lácteos,https://images.openfoodfacts.org/images/products/841/480/100/1494/front_es.71.200.jpg,off,2026-03-27
 8420403040021,Tentaculos Calamari Ajillo,Antiqua,,,,Otros,,off,2026-04-02
 8421384126094,Jamón Serrano,Loriente,,,,Carnes y embutidos,,off,2026-04-02
@@ -24990,6 +25055,7 @@ codigo,nombre,marca,cantidad,unidad,contenido,categoria,imagen,fuente,actualizad
 8426572071255,Fuet Catalan,Joada,150,g,150 g,Carnes y embutidos,https://images.openfoodfacts.org/images/products/842/657/207/1255/front_es.22.200.jpg,off,2026-03-21
 8427610000060,Huevas de arenque tarrina,Avruga,55,g,"55g, 120g, 350g, 900g",Enlatados,https://images.openfoodfacts.org/images/products/842/761/000/0060/front_es.31.200.jpg,off,2026-11-13
 8435037806806,Bio pan rallado espelta,Sol Natural,300,g,300 g,Abarrotes,https://images.openfoodfacts.org/images/products/843/503/780/6806/front_es.12.200.jpg,off,2026-04-02
+8435055826060,Barcelona Milk Chocolate,Torras,,,,Lácteos,,off,2026-12-24
 8435417229966,Dulce de leche,Havanna,,,,Lácteos,,off,2026-11-22
 8435434304417,Paella De Mariscos,Congelados De Navarra,,,,Abarrotes,https://images.openfoodfacts.org/images/products/843/543/430/4417/front_pt.3.200.jpg,off,2026-12-07
 8435474436314,Ambientair Spray Perfumado Bamboo + Citronella,Ambientair,250,ml,250 ml,Abarrotes,https://images.openfoodfacts.org/images/products/843/547/443/6314/front_es.3.200.jpg,off,2026-08-30
